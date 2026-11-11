@@ -1,0 +1,63 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+~$*
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+
+# Working files and generated output
+tmp/
+temp/
+__pycache__/
+*.pyc
+outputs/*
+!outputs/.gitkeep
+applications/*
+!applications/.gitkeep
+
+# Original documents, recordings and archives stay local
+sources/originals/
+*.pdf
+*.doc
+*.docx
+*.pptx
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+
+# Large native CAD/CAE files and solver outputs stay local by default
+*.sldprt
+*.SLDPRT
+*.sldasm
+*.SLDASM
+*.slddrw
+*.SLDDRW
+*.step
+*.STEP
+*.stp
+*.stl
+*.cae
+*.odb
+*.sim
+*.lck
+*.sta
+*.msg
+*.dat
+*.res
+*.prt
+*.abq

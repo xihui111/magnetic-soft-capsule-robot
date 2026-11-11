@@ -1,0 +1,206 @@
+[
+  {
+    "source": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_制造过程视频.mp4",
+    "frames": 11091,
+    "fps": 30.0,
+    "duration_seconds": 369.7,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 1663,
+        "time_seconds": 55.43333333333333,
+        "decoded": true,
+        "image": "video-1-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 4990,
+        "time_seconds": 166.33333333333334,
+        "decoded": true,
+        "image": "video-1-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 8318,
+        "time_seconds": 277.26666666666665,
+        "decoded": true,
+        "image": "video-1-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  },
+  {
+    "source": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_结果检测过程视频.mp4",
+    "frames": 4062,
+    "fps": 30.0,
+    "duration_seconds": 135.4,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 609,
+        "time_seconds": 20.3,
+        "decoded": true,
+        "image": "video-2-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 1827,
+        "time_seconds": 60.9,
+        "decoded": true,
+        "image": "video-2-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 3046,
+        "time_seconds": 101.53333333333333,
+        "decoded": true,
+        "image": "video-2-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  },
+  {
+    "source": "验收材料/5月19日.mp4",
+    "frames": 6374,
+    "fps": 30.0,
+    "duration_seconds": 212.46666666666667,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 956,
+        "time_seconds": 31.866666666666667,
+        "decoded": true,
+        "image": "video-3-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 2868,
+        "time_seconds": 95.6,
+        "decoded": true,
+        "image": "video-3-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 4780,
+        "time_seconds": 159.33333333333334,
+        "decoded": true,
+        "image": "video-3-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  },
+  {
+    "source": "验收材料/复杂管道.mp4",
+    "frames": 1702,
+    "fps": 30.0,
+    "duration_seconds": 56.733333333333334,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 255,
+        "time_seconds": 8.5,
+        "decoded": true,
+        "image": "video-4-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 765,
+        "time_seconds": 25.5,
+        "decoded": true,
+        "image": "video-4-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 1276,
+        "time_seconds": 42.53333333333333,
+        "decoded": true,
+        "image": "video-4-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  },
+  {
+    "source": "验收材料/螺旋推进运动演示.mp4",
+    "frames": 364,
+    "fps": 30.0,
+    "duration_seconds": 12.133333333333333,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 54,
+        "time_seconds": 1.8,
+        "decoded": true,
+        "image": "video-5-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 163,
+        "time_seconds": 5.433333333333334,
+        "decoded": true,
+        "image": "video-5-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 273,
+        "time_seconds": 9.1,
+        "decoded": true,
+        "image": "video-5-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  },
+  {
+    "source": "验收材料/被动运动实验.mp4",
+    "frames": 237,
+    "fps": 30.0,
+    "duration_seconds": 7.9,
+    "width": 640,
+    "height": 480,
+    "samples": [
+      {
+        "fraction": 0.15,
+        "frame": 35,
+        "time_seconds": 1.1666666666666667,
+        "decoded": true,
+        "image": "video-6-sample-1.jpg"
+      },
+      {
+        "fraction": 0.45,
+        "frame": 106,
+        "time_seconds": 3.533333333333333,
+        "decoded": true,
+        "image": "video-6-sample-2.jpg"
+      },
+      {
+        "fraction": 0.75,
+        "frame": 177,
+        "time_seconds": 5.9,
+        "decoded": true,
+        "image": "video-6-sample-3.jpg"
+      }
+    ],
+    "source_path_base": "parent_of_repository",
+    "source_file_in_repository": false,
+    "sample_image_path_base": "directory_of_this_index"
+  }
+]
