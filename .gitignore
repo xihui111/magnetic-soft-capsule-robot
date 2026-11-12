@@ -1,63 +1,27 @@
-# Operating system and editor files
-.DS_Store
-Thumbs.db
-desktop.ini
-.idea/
-.vscode/
-*.swp
-~$*
-
-# Local credentials and configuration
+# Local credentials and editor files
 .env
 .env.*
 !.env.example
-*.pem
 *.key
-*.p12
-*.pfx
-*.local
-
-# Working files and generated output
-tmp/
-temp/
+*.pem
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+~$*
 __pycache__/
 *.pyc
-outputs/*
-!outputs/.gitkeep
-applications/*
-!applications/.gitkeep
 
-# Original documents, recordings and archives stay local
-sources/originals/
-*.pdf
-*.doc
-*.docx
-*.pptx
+# Newly generated solver runs belong in an isolated local directory
+runs/
+tmp/
+*.lck
+
+# Large original material is distributed as Release assets
+release-assets/
+*.odb
+*.cae
+*.mp4
 *.zip
 *.7z
-*.rar
-*.mp4
-*.mov
-*.avi
-
-# Large native CAD/CAE files and solver outputs stay local by default
-*.sldprt
-*.SLDPRT
-*.sldasm
-*.SLDASM
-*.slddrw
-*.SLDDRW
-*.step
-*.STEP
-*.stp
-*.stl
-*.cae
-*.odb
-*.sim
-*.lck
-*.sta
-*.msg
-*.dat
-*.res
-*.prt
-*.abq

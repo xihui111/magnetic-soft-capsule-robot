@@ -1,0 +1,1004 @@
+{
+  "review_date": "2026-11-12",
+  "scope": "read-only STEP/SAT source inspection; no FE solve",
+  "source_files": [
+    {
+      "source": "jiaonang.STEP",
+      "bytes": 171215,
+      "sha256": "09ef3f60b54db11ac774873eb06c3dab7f6447148083976297ae8f0fdad65c95",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": {
+        "description": "STEP AP203",
+        "filename_and_timestamp": [
+          "jiaonang.STEP",
+          "2026-05-08T07:29:16"
+        ],
+        "schema": "CONFIG_CONTROL_DESIGN",
+        "preprocessor": "SwSTEP 2.0",
+        "originating_system": "SolidWorks 2023",
+        "author_email_present": true
+      },
+      "entity_count": 1665,
+      "entity_type_counts": {
+        "ADVANCED_BREP_SHAPE_REPRESENTATION": 1,
+        "ADVANCED_FACE": 28,
+        "APPLICATION_CONTEXT": 2,
+        "APPLICATION_PROTOCOL_DEFINITION": 2,
+        "APPROVAL": 3,
+        "APPROVAL_DATE_TIME": 3,
+        "APPROVAL_PERSON_ORGANIZATION": 3,
+        "APPROVAL_ROLE": 3,
+        "APPROVAL_STATUS": 3,
+        "AXIS2_PLACEMENT_3D": 49,
+        "B_SPLINE_CURVE_WITH_KNOTS": 24,
+        "B_SPLINE_SURFACE_WITH_KNOTS": 8,
+        "CALENDAR_DATE": 5,
+        "CARTESIAN_POINT": 1023,
+        "CC_DESIGN_APPROVAL": 3,
+        "CC_DESIGN_DATE_AND_TIME_ASSIGNMENT": 2,
+        "CC_DESIGN_PERSON_AND_ORGANIZATION_ASSIGNMENT": 5,
+        "CC_DESIGN_SECURITY_CLASSIFICATION": 1,
+        "CIRCLE": 28,
+        "CLOSED_SHELL": 3,
+        "CONICAL_SURFACE": 4,
+        "COORDINATED_UNIVERSAL_TIME_OFFSET": 5,
+        "DATE_AND_TIME": 5,
+        "DATE_TIME_ROLE": 2,
+        "DESIGN_CONTEXT": 1,
+        "DIRECTION": 106,
+        "EDGE_CURVE": 60,
+        "EDGE_LOOP": 28,
+        "FACE_OUTER_BOUND": 28,
+        "GEOMETRIC_REPRESENTATION_CONTEXT": 1,
+        "GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT": 1,
+        "GLOBAL_UNIT_ASSIGNED_CONTEXT": 1,
+        "LENGTH_UNIT": 1,
+        "LINE": 8,
+        "LOCAL_TIME": 5,
+        "MANIFOLD_SOLID_BREP": 3,
+        "MECHANICAL_CONTEXT": 1,
+        "NAMED_UNIT": 3,
+        "ORGANIZATION": 1,
+        "ORIENTED_EDGE": 120,
+        "PERSON": 1,
+        "PERSON_AND_ORGANIZATION": 8,
+        "PERSON_AND_ORGANIZATION_ROLE": 5,
+        "PLANE": 8,
+        "PLANE_ANGLE_UNIT": 1,
+        "PRODUCT": 1,
+        "PRODUCT_DEFINITION": 1,
+        "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 1,
+        "PRODUCT_DEFINITION_SHAPE": 1,
+        "PRODUCT_RELATED_PRODUCT_CATEGORY": 1,
+        "REPRESENTATION_CONTEXT": 1,
+        "SECURITY_CLASSIFICATION": 1,
+        "SECURITY_CLASSIFICATION_LEVEL": 1,
+        "SHAPE_DEFINITION_REPRESENTATION": 1,
+        "SI_UNIT": 3,
+        "SOLID_ANGLE_UNIT": 1,
+        "SPHERICAL_SURFACE": 8,
+        "UNCERTAINTY_MEASURE_WITH_UNIT": 1,
+        "VECTOR": 8,
+        "VERTEX_POINT": 38
+      },
+      "units": [
+        "$, .RADIAN. ",
+        "$, .STERADIAN. ",
+        ".MILLI., .METRE. "
+      ],
+      "solids": [
+        {
+          "entity_id": 617,
+          "label": "切除-拉伸2",
+          "shell_entity_id": 238,
+          "shell_face_references": [
+            106,
+            87,
+            828,
+            212,
+            519,
+            1350,
+            688,
+            703,
+            321,
+            21,
+            1661,
+            1576,
+            809,
+            1458,
+            1146,
+            446
+          ]
+        },
+        {
+          "entity_id": 632,
+          "label": "切除-旋转13",
+          "shell_entity_id": 1189,
+          "shell_face_references": [
+            1596,
+            1249,
+            1119,
+            1067,
+            987,
+            1210
+          ]
+        },
+        {
+          "entity_id": 1158,
+          "label": "阵列(圆周)1",
+          "shell_entity_id": 1486,
+          "shell_face_references": [
+            1425,
+            1487,
+            133,
+            904,
+            490,
+            1399
+          ]
+        }
+      ],
+      "products": [
+        {
+          "entity_id": 1218,
+          "definition": "PRODUCT ( 'jiaonang', 'jiaonang', '', ( #1624 ) )"
+        }
+      ],
+      "analytic_surfaces": {
+        "SPHERICAL_SURFACE": [
+          {
+            "entity_id": 459,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1030, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 500,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #823, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 590,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #515, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 599,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1196, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 719,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1211, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 771,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1021, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 1068,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #712, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 1620,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #168, 4.500000000000000888 )"
+          }
+        ],
+        "CYLINDRICAL_SURFACE": [],
+        "CONICAL_SURFACE": [
+          {
+            "entity_id": 3,
+            "definition": "CONICAL_SURFACE ( 'NONE', #1452, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 184,
+            "definition": "CONICAL_SURFACE ( 'NONE', #474, 4.461556011257495236, 0.1308074960777073914 )"
+          },
+          {
+            "entity_id": 1247,
+            "definition": "CONICAL_SURFACE ( 'NONE', #390, 4.461556011257495236, 0.1308074960777073914 )"
+          },
+          {
+            "entity_id": 1593,
+            "definition": "CONICAL_SURFACE ( 'NONE', #874, 3.668390498145052359, 0.1308074960777073081 )"
+          }
+        ],
+        "TOROIDAL_SURFACE": []
+      },
+      "source_unchanged_after_review": true
+    },
+    {
+      "source": "jn1/jn.STEP",
+      "bytes": 36544,
+      "sha256": "259ae16a603a0bef23758f0fb6aa52da7be8c3a7b4c0a386450876b5202fc2eb",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": {
+        "description": "STEP AP214",
+        "filename_and_timestamp": [
+          "jn.STEP",
+          "2026-02-01T07:32:47"
+        ],
+        "schema": "AUTOMOTIVE_DESIGN",
+        "preprocessor": "SwSTEP 2.0",
+        "originating_system": "SolidWorks 2023",
+        "author_email_present": true
+      },
+      "entity_count": 491,
+      "entity_type_counts": {
+        "ADVANCED_BREP_SHAPE_REPRESENTATION": 1,
+        "ADVANCED_FACE": 16,
+        "APPLICATION_CONTEXT": 2,
+        "APPLICATION_PROTOCOL_DEFINITION": 2,
+        "AXIS2_PLACEMENT_3D": 45,
+        "CARTESIAN_POINT": 75,
+        "CIRCLE": 28,
+        "CLOSED_SHELL": 1,
+        "COLOUR_RGB": 1,
+        "CONICAL_SURFACE": 4,
+        "DIRECTION": 98,
+        "EDGE_CURVE": 36,
+        "EDGE_LOOP": 16,
+        "FACE_OUTER_BOUND": 16,
+        "FILL_AREA_STYLE": 1,
+        "FILL_AREA_STYLE_COLOUR": 1,
+        "GEOMETRIC_REPRESENTATION_CONTEXT": 2,
+        "GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT": 2,
+        "GLOBAL_UNIT_ASSIGNED_CONTEXT": 2,
+        "LENGTH_UNIT": 2,
+        "LINE": 8,
+        "MANIFOLD_SOLID_BREP": 1,
+        "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 1,
+        "NAMED_UNIT": 6,
+        "ORIENTED_EDGE": 72,
+        "PLANE": 4,
+        "PLANE_ANGLE_UNIT": 2,
+        "PRESENTATION_LAYER_ASSIGNMENT": 1,
+        "PRESENTATION_STYLE_ASSIGNMENT": 1,
+        "PRODUCT": 1,
+        "PRODUCT_CONTEXT": 1,
+        "PRODUCT_DEFINITION": 1,
+        "PRODUCT_DEFINITION_CONTEXT": 1,
+        "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 1,
+        "PRODUCT_DEFINITION_SHAPE": 1,
+        "PRODUCT_RELATED_PRODUCT_CATEGORY": 1,
+        "REPRESENTATION_CONTEXT": 2,
+        "SHAPE_DEFINITION_REPRESENTATION": 1,
+        "SI_UNIT": 6,
+        "SOLID_ANGLE_UNIT": 2,
+        "SPHERICAL_SURFACE": 8,
+        "STYLED_ITEM": 1,
+        "SURFACE_SIDE_STYLE": 1,
+        "SURFACE_STYLE_FILL_AREA": 1,
+        "SURFACE_STYLE_USAGE": 1,
+        "UNCERTAINTY_MEASURE_WITH_UNIT": 2,
+        "VECTOR": 8,
+        "VERTEX_POINT": 22
+      },
+      "units": [
+        "$, .RADIAN. ",
+        "$, .STERADIAN. ",
+        ".MILLI., .METRE. "
+      ],
+      "solids": [
+        {
+          "entity_id": 379,
+          "label": "切除-拉伸2",
+          "shell_entity_id": 155,
+          "shell_face_references": [
+            164,
+            2,
+            358,
+            301,
+            389,
+            181,
+            374,
+            149,
+            433,
+            281,
+            418,
+            87,
+            214,
+            375,
+            213,
+            199
+          ]
+        }
+      ],
+      "products": [
+        {
+          "entity_id": 208,
+          "definition": "PRODUCT ( 'jn', 'jn', '', ( #279 ) )"
+        }
+      ],
+      "analytic_surfaces": {
+        "SPHERICAL_SURFACE": [
+          {
+            "entity_id": 31,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #25, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 92,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #312, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 198,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #41, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 249,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #431, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 317,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #350, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 353,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #110, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 434,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #138, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 450,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #369, 2.799999999999999378 )"
+          }
+        ],
+        "CYLINDRICAL_SURFACE": [],
+        "CONICAL_SURFACE": [
+          {
+            "entity_id": 71,
+            "definition": "CONICAL_SURFACE ( 'NONE', #246, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 111,
+            "definition": "CONICAL_SURFACE ( 'NONE', #102, 4.461556011257495236, 0.1308074960777073914 )"
+          },
+          {
+            "entity_id": 288,
+            "definition": "CONICAL_SURFACE ( 'NONE', #484, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 320,
+            "definition": "CONICAL_SURFACE ( 'NONE', #384, 4.461556011257495236, 0.1308074960777073914 )"
+          }
+        ],
+        "TOROIDAL_SURFACE": []
+      },
+      "source_unchanged_after_review": true
+    },
+    {
+      "source": "jn1/jn1.STEP",
+      "bytes": 173022,
+      "sha256": "f08bdd25b08779bc80c4108b77394c2a20d1f15535aeb96a76b18236741fc7b8",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": {
+        "description": "STEP AP214",
+        "filename_and_timestamp": [
+          "jn1.STEP",
+          "2026-01-28T11:12:58"
+        ],
+        "schema": "AUTOMOTIVE_DESIGN",
+        "preprocessor": "SwSTEP 2.0",
+        "originating_system": "SolidWorks 2023",
+        "author_email_present": true
+      },
+      "entity_count": 1665,
+      "entity_type_counts": {
+        "ADVANCED_BREP_SHAPE_REPRESENTATION": 1,
+        "ADVANCED_FACE": 28,
+        "APPLICATION_CONTEXT": 2,
+        "APPLICATION_PROTOCOL_DEFINITION": 2,
+        "AXIS2_PLACEMENT_3D": 49,
+        "B_SPLINE_CURVE_WITH_KNOTS": 26,
+        "B_SPLINE_SURFACE_WITH_KNOTS": 8,
+        "CARTESIAN_POINT": 1033,
+        "CIRCLE": 28,
+        "CLOSED_SHELL": 3,
+        "COLOUR_RGB": 3,
+        "CONICAL_SURFACE": 4,
+        "DIRECTION": 106,
+        "EDGE_CURVE": 62,
+        "EDGE_LOOP": 28,
+        "FACE_OUTER_BOUND": 28,
+        "FILL_AREA_STYLE": 3,
+        "FILL_AREA_STYLE_COLOUR": 3,
+        "GEOMETRIC_REPRESENTATION_CONTEXT": 4,
+        "GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT": 4,
+        "GLOBAL_UNIT_ASSIGNED_CONTEXT": 4,
+        "LENGTH_UNIT": 4,
+        "LINE": 8,
+        "MANIFOLD_SOLID_BREP": 3,
+        "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 3,
+        "NAMED_UNIT": 12,
+        "ORIENTED_EDGE": 124,
+        "PLANE": 8,
+        "PLANE_ANGLE_UNIT": 4,
+        "PRESENTATION_LAYER_ASSIGNMENT": 3,
+        "PRESENTATION_STYLE_ASSIGNMENT": 3,
+        "PRODUCT": 1,
+        "PRODUCT_CONTEXT": 1,
+        "PRODUCT_DEFINITION": 1,
+        "PRODUCT_DEFINITION_CONTEXT": 1,
+        "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 1,
+        "PRODUCT_DEFINITION_SHAPE": 1,
+        "PRODUCT_RELATED_PRODUCT_CATEGORY": 1,
+        "REPRESENTATION_CONTEXT": 4,
+        "SHAPE_DEFINITION_REPRESENTATION": 1,
+        "SI_UNIT": 12,
+        "SOLID_ANGLE_UNIT": 4,
+        "SPHERICAL_SURFACE": 8,
+        "STYLED_ITEM": 3,
+        "SURFACE_SIDE_STYLE": 3,
+        "SURFACE_STYLE_FILL_AREA": 3,
+        "SURFACE_STYLE_USAGE": 3,
+        "UNCERTAINTY_MEASURE_WITH_UNIT": 4,
+        "VECTOR": 8,
+        "VERTEX_POINT": 40
+      },
+      "units": [
+        "$, .RADIAN. ",
+        "$, .STERADIAN. ",
+        ".MILLI., .METRE. "
+      ],
+      "solids": [
+        {
+          "entity_id": 10,
+          "label": "切除-旋转1",
+          "shell_entity_id": 1377,
+          "shell_face_references": [
+            1564,
+            398,
+            981,
+            972,
+            520,
+            896
+          ]
+        },
+        {
+          "entity_id": 1387,
+          "label": "阵列(圆周)1",
+          "shell_entity_id": 1167,
+          "shell_face_references": [
+            623,
+            838,
+            1472,
+            748,
+            1451,
+            1196
+          ]
+        },
+        {
+          "entity_id": 1391,
+          "label": "切除-拉伸2",
+          "shell_entity_id": 794,
+          "shell_face_references": [
+            1362,
+            193,
+            81,
+            1381,
+            244,
+            1574,
+            278,
+            1647,
+            1343,
+            497,
+            374,
+            1340,
+            360,
+            1092,
+            1312,
+            371
+          ]
+        }
+      ],
+      "products": [
+        {
+          "entity_id": 1311,
+          "definition": "PRODUCT ( 'jn1', 'jn1', '', ( #1380 ) )"
+        }
+      ],
+      "analytic_surfaces": {
+        "SPHERICAL_SURFACE": [
+          {
+            "entity_id": 385,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #621, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 452,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1246, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 647,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #435, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 895,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #116, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 1289,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #170, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 1307,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #95, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 1578,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1009, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 1609,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #220, 3.699999999999999289 )"
+          }
+        ],
+        "CYLINDRICAL_SURFACE": [],
+        "CONICAL_SURFACE": [
+          {
+            "entity_id": 733,
+            "definition": "CONICAL_SURFACE ( 'NONE', #1378, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 789,
+            "definition": "CONICAL_SURFACE ( 'NONE', #43, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 1413,
+            "definition": "CONICAL_SURFACE ( 'NONE', #1631, 4.461556011257495236, 0.1308074960777073914 )"
+          },
+          {
+            "entity_id": 1595,
+            "definition": "CONICAL_SURFACE ( 'NONE', #459, 4.461556011257495236, 0.1308074960777073914 )"
+          }
+        ],
+        "TOROIDAL_SURFACE": []
+      },
+      "source_unchanged_after_review": true
+    },
+    {
+      "source": "jn1/jn2.STEP",
+      "bytes": 164329,
+      "sha256": "ed49e4126a7c0fa25beaa4e08620d472cdf031d17be0398c0f4a95272a481189",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": {
+        "description": "STEP AP214",
+        "filename_and_timestamp": [
+          "jn2.STEP",
+          "2026-01-30T08:58:52"
+        ],
+        "schema": "AUTOMOTIVE_DESIGN",
+        "preprocessor": "SwSTEP 2.0",
+        "originating_system": "SolidWorks 2023",
+        "author_email_present": true
+      },
+      "entity_count": 1547,
+      "entity_type_counts": {
+        "ADVANCED_BREP_SHAPE_REPRESENTATION": 1,
+        "ADVANCED_FACE": 26,
+        "APPLICATION_CONTEXT": 2,
+        "APPLICATION_PROTOCOL_DEFINITION": 2,
+        "AXIS2_PLACEMENT_3D": 39,
+        "B_SPLINE_CURVE_WITH_KNOTS": 24,
+        "B_SPLINE_SURFACE_WITH_KNOTS": 8,
+        "CARTESIAN_POINT": 1015,
+        "CIRCLE": 20,
+        "CLOSED_SHELL": 3,
+        "COLOUR_RGB": 3,
+        "CONICAL_SURFACE": 4,
+        "DIRECTION": 84,
+        "EDGE_CURVE": 50,
+        "EDGE_LOOP": 26,
+        "FACE_OUTER_BOUND": 26,
+        "FILL_AREA_STYLE": 3,
+        "FILL_AREA_STYLE_COLOUR": 3,
+        "GEOMETRIC_REPRESENTATION_CONTEXT": 4,
+        "GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT": 4,
+        "GLOBAL_UNIT_ASSIGNED_CONTEXT": 4,
+        "LENGTH_UNIT": 4,
+        "LINE": 6,
+        "MANIFOLD_SOLID_BREP": 3,
+        "MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION": 3,
+        "NAMED_UNIT": 12,
+        "ORIENTED_EDGE": 100,
+        "PLANE": 6,
+        "PLANE_ANGLE_UNIT": 4,
+        "PRESENTATION_LAYER_ASSIGNMENT": 3,
+        "PRESENTATION_STYLE_ASSIGNMENT": 3,
+        "PRODUCT": 1,
+        "PRODUCT_CONTEXT": 1,
+        "PRODUCT_DEFINITION": 1,
+        "PRODUCT_DEFINITION_CONTEXT": 1,
+        "PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE": 1,
+        "PRODUCT_DEFINITION_SHAPE": 1,
+        "PRODUCT_RELATED_PRODUCT_CATEGORY": 1,
+        "REPRESENTATION_CONTEXT": 4,
+        "SHAPE_DEFINITION_REPRESENTATION": 1,
+        "SI_UNIT": 12,
+        "SOLID_ANGLE_UNIT": 4,
+        "SPHERICAL_SURFACE": 8,
+        "STYLED_ITEM": 3,
+        "SURFACE_SIDE_STYLE": 3,
+        "SURFACE_STYLE_FILL_AREA": 3,
+        "SURFACE_STYLE_USAGE": 3,
+        "UNCERTAINTY_MEASURE_WITH_UNIT": 4,
+        "VECTOR": 6,
+        "VERTEX_POINT": 30
+      },
+      "units": [
+        "$, .RADIAN. ",
+        "$, .STERADIAN. ",
+        ".MILLI., .METRE. "
+      ],
+      "solids": [
+        {
+          "entity_id": 534,
+          "label": "切除-拉伸2",
+          "shell_entity_id": 888,
+          "shell_face_references": [
+            752,
+            237,
+            472,
+            1265,
+            1147,
+            1540,
+            988,
+            1173,
+            620,
+            867,
+            749,
+            42,
+            492,
+            526
+          ]
+        },
+        {
+          "entity_id": 1048,
+          "label": "切除-旋转13",
+          "shell_entity_id": 353,
+          "shell_face_references": [
+            536,
+            1148,
+            918,
+            1053,
+            1038,
+            198
+          ]
+        },
+        {
+          "entity_id": 1055,
+          "label": "阵列(圆周)1",
+          "shell_entity_id": 561,
+          "shell_face_references": [
+            799,
+            1077,
+            149,
+            197,
+            453,
+            638
+          ]
+        }
+      ],
+      "products": [
+        {
+          "entity_id": 852,
+          "definition": "PRODUCT ( 'jn2', 'jn2', '', ( #521 ) )"
+        }
+      ],
+      "analytic_surfaces": {
+        "SPHERICAL_SURFACE": [
+          {
+            "entity_id": 116,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #917, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 144,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1369, 4.500000000000000888 )"
+          },
+          {
+            "entity_id": 210,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1436, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 359,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1463, 2.799999999999999378 )"
+          },
+          {
+            "entity_id": 833,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #745, 3.699999999999999289 )"
+          },
+          {
+            "entity_id": 863,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1164, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 934,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #699, 3.600000000000000977 )"
+          },
+          {
+            "entity_id": 1271,
+            "definition": "SPHERICAL_SURFACE ( 'NONE', #1261, 4.500000000000000888 )"
+          }
+        ],
+        "CYLINDRICAL_SURFACE": [],
+        "CONICAL_SURFACE": [
+          {
+            "entity_id": 37,
+            "definition": "CONICAL_SURFACE ( 'NONE', #912, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 249,
+            "definition": "CONICAL_SURFACE ( 'NONE', #660, 4.461556011257495236, 0.1308074960777073914 )"
+          },
+          {
+            "entity_id": 1236,
+            "definition": "CONICAL_SURFACE ( 'NONE', #1041, 3.668390498145052359, 0.1308074960777073081 )"
+          },
+          {
+            "entity_id": 1495,
+            "definition": "CONICAL_SURFACE ( 'NONE', #827, 4.461556011257495236, 0.1308074960777073914 )"
+          }
+        ],
+        "TOROIDAL_SURFACE": []
+      },
+      "source_unchanged_after_review": true
+    },
+    {
+      "source": "jn1/temp-jn-new.sat",
+      "bytes": 63085,
+      "sha256": "29a7e02d25a10662a7f4e18c5c0ecfcba3ab8bfa5c1e53316bd9c4427cd0f924",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": [
+        "3100 0 2 0           ",
+        "21 Abaqus/CAE 2022 - 310 12 ACIS 31.0 NT 24 Sun Feb  1 15:44:05 2026 ",
+        "1 9.9999999999999995e-07 1e-10 "
+      ],
+      "entity_type_counts": {
+        "body": 1,
+        "coedge": 72,
+        "collection": 6,
+        "cone-surface": 4,
+        "edge": 36,
+        "ellipse-curve": 28,
+        "face": 16,
+        "group_ptr-ct-attrib": 5,
+        "integer_attrib-name_attrib-gen-attrib": 8,
+        "loop": 16,
+        "lump": 1,
+        "plane-surface": 4,
+        "point": 22,
+        "rgb_color-st-attrib": 2,
+        "shell": 1,
+        "sphere-surface": 8,
+        "straight-curve": 8,
+        "string_attrib-name_attrib-gen-attrib": 257,
+        "vertex": 22
+      },
+      "cached_body_bboxes": [
+        {
+          "body_entity_id": 0,
+          "cached_bbox_low": [
+            -4.500000000000001,
+            -10.500000000000002,
+            -4.500000000000001
+          ],
+          "cached_bbox_high": [
+            4.500000000000001,
+            4.500000000000001,
+            4.500000000000001
+          ]
+        }
+      ],
+      "source_product_names": [
+        "NONE",
+        "jn"
+      ],
+      "source_unchanged_after_review": true
+    },
+    {
+      "source": "jn1/temp-jn2-new.sat",
+      "bytes": 206554,
+      "sha256": "6801413d686a4375b9daaf7273d5a50210c99a753c42a453379c904d3c7e6263",
+      "text_encoding": "latin-1 (lossless byte mapping for ASCII STEP/SAT syntax)",
+      "header": [
+        "3100 0 4 0           ",
+        "21 Abaqus/CAE 2022 - 310 12 ACIS 31.0 NT 24 Sun Feb  1 15:25:59 2026 ",
+        "1 9.9999999999999995e-07 1e-10 "
+      ],
+      "entity_type_counts": {
+        "body": 3,
+        "coedge": 100,
+        "collection": 6,
+        "cone-surface": 4,
+        "edge": 50,
+        "ellipse-curve": 20,
+        "face": 26,
+        "group_ptr-ct-attrib": 5,
+        "intcurve-curve": 24,
+        "integer_attrib-name_attrib-gen-attrib": 12,
+        "loop": 26,
+        "lump": 3,
+        "pcurve": 32,
+        "plane-surface": 6,
+        "point": 30,
+        "rgb_color-st-attrib": 6,
+        "shell": 3,
+        "sphere-surface": 8,
+        "spline-surface": 8,
+        "straight-curve": 6,
+        "string_attrib-name_attrib-gen-attrib": 379,
+        "vertex": 30
+      },
+      "cached_body_bboxes": [
+        {
+          "body_entity_id": 0,
+          "cached_bbox_low": [
+            -4.500000000000001,
+            -10.500000000000002,
+            -4.500000000000001
+          ],
+          "cached_bbox_high": [
+            4.500000000000001,
+            4.500000000000001,
+            4.500000000000001
+          ]
+        },
+        {
+          "body_entity_id": 1,
+          "cached_bbox_low": [
+            -4.116620974141841,
+            -7.395860859174402,
+            -4.8701318159742275
+          ],
+          "cached_bbox_high": [
+            4.627179007356877,
+            -0.6580348837304474,
+            4.420778418376334
+          ]
+        },
+        {
+          "body_entity_id": 2,
+          "cached_bbox_low": [
+            -4.627179007356877,
+            -7.395860859174402,
+            -4.420778418376334
+          ],
+          "cached_bbox_high": [
+            4.116620974141841,
+            -0.6580348837304474,
+            4.8701318159742275
+          ]
+        }
+      ],
+      "source_product_names": [
+        "NONE",
+        "jn2"
+      ],
+      "source_unchanged_after_review": true
+    }
+  ],
+  "hash_duplicates": [],
+  "body_signature_method": "Recursive entity-reference signature ignoring labels and export IDs, CLOSED_SHELL face references sorted, floating numbers rounded to 1e-9; source-level comparison, not formal kernel geometric equivalence.",
+  "body_signatures": [
+    {
+      "source": "jiaonang.STEP",
+      "solid_entity_id": 617,
+      "label": "切除-拉伸2",
+      "topological_geometry_signature_1e_minus_9": "65a149f0d2ebba4f56bae85a867b04ad65c63f7127ee3d3cf433f59e20e9fbab",
+      "same_signature_as": [
+        {
+          "source": "jn1/jn.STEP",
+          "solid_entity_id": 379
+        }
+      ]
+    },
+    {
+      "source": "jiaonang.STEP",
+      "solid_entity_id": 632,
+      "label": "切除-旋转13",
+      "topological_geometry_signature_1e_minus_9": "a2ddd54189c0d5e710d9cb3cd669a22ba6e0971c07f9551a697e70bf3b3463a0",
+      "same_signature_as": []
+    },
+    {
+      "source": "jiaonang.STEP",
+      "solid_entity_id": 1158,
+      "label": "阵列(圆周)1",
+      "topological_geometry_signature_1e_minus_9": "709f86ddf64bef0d9897e59ab840004f9744750724a2de15abf03c933aec0902",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn.STEP",
+      "solid_entity_id": 379,
+      "label": "切除-拉伸2",
+      "topological_geometry_signature_1e_minus_9": "65a149f0d2ebba4f56bae85a867b04ad65c63f7127ee3d3cf433f59e20e9fbab",
+      "same_signature_as": [
+        {
+          "source": "jiaonang.STEP",
+          "solid_entity_id": 617
+        }
+      ]
+    },
+    {
+      "source": "jn1/jn1.STEP",
+      "solid_entity_id": 10,
+      "label": "切除-旋转1",
+      "topological_geometry_signature_1e_minus_9": "1ecca2a9a466a9b92738de27320c5c1ecf62b41c674a7ee0b93ce4983c6097fe",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn1.STEP",
+      "solid_entity_id": 1387,
+      "label": "阵列(圆周)1",
+      "topological_geometry_signature_1e_minus_9": "b81e886299266d8d0581d2dc3992d8d5c5ea211508fb21def3242b0dd83d4395",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn1.STEP",
+      "solid_entity_id": 1391,
+      "label": "切除-拉伸2",
+      "topological_geometry_signature_1e_minus_9": "960f4d6fc03e199017349fa4669ad2b126d2a5e88af06023b1b56ef3a9cbde4d",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn2.STEP",
+      "solid_entity_id": 534,
+      "label": "切除-拉伸2",
+      "topological_geometry_signature_1e_minus_9": "702e4ffab8c4ef82963eeeb2f072407ffc5f30b9eb388248a5dd0b764de57a84",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn2.STEP",
+      "solid_entity_id": 1048,
+      "label": "切除-旋转13",
+      "topological_geometry_signature_1e_minus_9": "823a12ea2b858ec23c3aad556eb9512e8a09c250318a5239e9294b8cedca4739",
+      "same_signature_as": []
+    },
+    {
+      "source": "jn1/jn2.STEP",
+      "solid_entity_id": 1055,
+      "label": "阵列(圆周)1",
+      "topological_geometry_signature_1e_minus_9": "0c37c7e4b3d705ae6d170be1af59cf4aa7b4e79086ecfc87f15cc0a53df76c6b",
+      "same_signature_as": []
+    }
+  ],
+  "source_geometry_parameters": {
+    "length_unit": "mm",
+    "main_axis": "Y",
+    "outer_cap_radii": [
+      4.5,
+      3.6
+    ],
+    "inner_cap_radii": [
+      3.7,
+      2.8
+    ],
+    "cap_radial_shell_thickness": 0.8,
+    "cap_center_y": [
+      0,
+      -6.9
+    ],
+    "cone_semi_angle_rad": 0.1308074960777074,
+    "cone_semi_angle_deg": 7.494717453926704
+  },
+  "kernel_measurement": {
+    "completed": false,
+    "true_geometry_bbox_mm": null,
+    "volume_mm3": null,
+    "preview": null,
+    "attempts": [
+      {
+        "runtime": "Abaqus/CAE 2022 noGUI",
+        "result": "Launcher information=release works; noGUI exited before script, including ASCII temporary path retry. No model damage inferred."
+      },
+      {
+        "runtime": "SolidWorks 2023 COM",
+        "result": "DispatchEx was denied by system HRESULT -2147024891 before importing files."
+      },
+      {
+        "runtime": "cadquery-ocp-novtk 8.0.1.1.0",
+        "installation_target": "tmp/single-project/step-runtime",
+        "result": "Official PyPI package transfer timed out after 24.1/47.5MB at reported 15.5 kB/s; not installed. No global environment changes."
+      }
+    ]
+  },
+  "limits": [
+    "STEP entity/control point coordinates are not used as a shape bounding box.",
+    "SAT stored body boxes are kernel-export metadata, not a fresh exact geometric evaluation.",
+    "Distinct hashes establish file differences, not a causal design revision history."
+  ]
+}

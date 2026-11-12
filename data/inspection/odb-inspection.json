@@ -1,0 +1,308 @@
+{
+  "interpreter": "2.7.15 (default, May 29 2021, 06:59:28) [MSC v.1928 64 bit (AMD64)]",
+  "operation": "read existing ODB with readOnly=True; no solve",
+  "databases": [
+    {
+      "odb_attributes": {
+        "isReadOnly": true,
+        "name": "jn1/jn_100MT_input.odb",
+        "description": "DDB object"
+      },
+      "name": "jn_100MT_input",
+      "sha256_after": "82f3daadd38e9dc3083fef7f69b3ea0146d3c5e5af0f5604f3102163efbd6522",
+      "job_data": {
+        "machineName": "",
+        "creationTime": "Fri May 15 14:26:48 GMT+08:00 2026",
+        "precision": "SINGLE_PRECISION",
+        "modificationTime": "Fri May 15 14:26:48 GMT+08:00 2026",
+        "version": "Abaqus/Standard 2022",
+        "analysisCode": "ABAQUS_STANDARD"
+      },
+      "instances": [
+        {
+          "elements": 6188,
+          "name": "PART-1-1",
+          "element_sets": {
+            "_S_SURF-1_S3": 106,
+            "PART-2": 1574,
+            "_S_SURF-1_S5": 60,
+            "PART-1": 1520,
+            "BC-SET-1": 40,
+            "_M_SURF-1_S4": 720,
+            "BC-SET-2": 52,
+            "ELDUMMY2": 1574,
+            "ELDUMMY1": 1520
+          },
+          "bounding_box": [
+            [
+              -0.004621224943548441,
+              0.004621224943548441
+            ],
+            [
+              -0.010499999858438969,
+              0.0044994172640144825
+            ],
+            [
+              -0.004867859184741974,
+              0.004867859184741974
+            ]
+          ],
+          "element_types": {
+            "RNODE3D": 3094,
+            "C3D8": 3094
+          },
+          "node_sets": {
+            "BC-SET-1": 24,
+            "PART-1": 2590,
+            "BC-SET-2": 30,
+            "PART-2": 2760,
+            "NALL": 4956
+          },
+          "nodes": 4956
+        }
+      ],
+      "assembly_node_sets": {
+        " ALL NODES": 4956,
+        "WarnNodeAdjust": 242,
+        "WarnNodeCommonTiedPair": 12
+      },
+      "steps": [
+        {
+          "history_regions": {},
+          "name": "Deform",
+          "last_frame_description": "Increment     11: Step Time =   0.1000",
+          "diagnostic_last_frame_max_U_only_not_validated": {
+            "node": 3863,
+            "instance": "PART-1-1",
+            "components": [
+              0.00019543952657841146,
+              0.00010719406418502331,
+              -2.438778665236896e-06
+            ],
+            "magnitude_in_model_units": 0.0002229195524705574
+          },
+          "last_frame_fields": {
+            "LE": {
+              "values": 24752,
+              "description": "Logarithmic strain components",
+              "components": [
+                "LE11",
+                "LE22",
+                "LE33",
+                "LE12",
+                "LE13",
+                "LE23"
+              ]
+            },
+            "U": {
+              "values": 4956,
+              "description": "Spatial displacement",
+              "components": [
+                "U1",
+                "U2",
+                "U3"
+              ]
+            },
+            "NE": {
+              "values": 24752,
+              "description": "Nominal strain components",
+              "components": [
+                "NE11",
+                "NE22",
+                "NE33",
+                "NE12",
+                "NE13",
+                "NE23"
+              ]
+            }
+          },
+          "frame_times": [
+            0.0,
+            0.0010000000474974513,
+            0.0020000000949949026,
+            0.0035000001080334187,
+            0.005750000011175871,
+            0.00912499986588955,
+            0.01418749988079071,
+            0.021781250834465027,
+            0.0331718735396862,
+            0.050257813185453415,
+            0.07588671892881393,
+            0.10000000149011612
+          ],
+          "frames": 12,
+          "time_period": 0.10000000149011612
+        }
+      ],
+      "sha256_before": "82f3daadd38e9dc3083fef7f69b3ea0146d3c5e5af0f5604f3102163efbd6522",
+      "unchanged": true
+    },
+    {
+      "odb_attributes": {
+        "isReadOnly": true,
+        "name": "jn1/jn0_100MT_input-1.odb",
+        "description": "DDB object"
+      },
+      "name": "jn0_100MT_input-1",
+      "sha256_after": "84d8c5dd89db43cb450561db6fce2caf6e84bc492f9ebd7ca3b60a4c6a9ef710",
+      "job_data": {
+        "machineName": "",
+        "creationTime": "Sun Feb 01 17:05:08 GMT+08:00 2026",
+        "precision": "SINGLE_PRECISION",
+        "modificationTime": "Sun Feb 01 17:05:08 GMT+08:00 2026",
+        "version": "Abaqus/Standard 2022",
+        "analysisCode": "ABAQUS_STANDARD"
+      },
+      "instances": [
+        {
+          "elements": 13568,
+          "name": "PART-1-1",
+          "element_sets": {
+            "__T0_JN-1_M_S5": 8,
+            "__T0_JN-1_M_S6": 2,
+            "PART-2": 3392,
+            "PART-1": 3392,
+            "BC-SET-1": 84,
+            "BC-SET-2": 84,
+            "ELDUMMY2": 3392,
+            "ELDUMMY1": 3392
+          },
+          "bounding_box": [
+            [
+              -0.004499923903495073,
+              0.004499923903495073
+            ],
+            [
+              -0.010499999858438969,
+              0.004497499205172062
+            ],
+            [
+              -0.004499923903495073,
+              0.004499923903495073
+            ]
+          ],
+          "element_types": {
+            "RNODE3D": 6784,
+            "C3D8": 6784
+          },
+          "node_sets": {
+            "_T0_JN-1_SN": 1,
+            "PART-2": 5421,
+            "PART-1": 5421,
+            "BC-SET-1": 44,
+            "BC-SET-2": 44,
+            "NALL": 10285
+          },
+          "nodes": 10285
+        }
+      ],
+      "assembly_node_sets": {
+        " ALL NODES": 10285,
+        "WarnNodeMissMainIntersect": 1
+      },
+      "steps": [
+        {
+          "history_regions": {},
+          "name": "Deform",
+          "last_frame_description": "Increment     44: Step Time =   3.1581E-03",
+          "diagnostic_last_frame_max_U_only_not_validated": {
+            "node": 11,
+            "instance": "PART-1-1",
+            "components": [
+              6.928136144779273e-07,
+              5.322733613866149e-07,
+              -1.4877670206914217e-09
+            ],
+            "magnitude_in_model_units": 8.736749350646278e-07
+          },
+          "last_frame_fields": {
+            "LE": {
+              "values": 54272,
+              "description": "Logarithmic strain components",
+              "components": [
+                "LE11",
+                "LE22",
+                "LE33",
+                "LE12",
+                "LE13",
+                "LE23"
+              ]
+            },
+            "U": {
+              "values": 10285,
+              "description": "Spatial displacement",
+              "components": [
+                "U1",
+                "U2",
+                "U3"
+              ]
+            },
+            "NE": {
+              "values": 54272,
+              "description": "Nominal strain components",
+              "components": [
+                "NE11",
+                "NE22",
+                "NE33",
+                "NE12",
+                "NE13",
+                "NE23"
+              ]
+            }
+          },
+          "frame_times": [
+            0.0,
+            0.0010000000474974513,
+            0.0020000000949949026,
+            0.002374999923631549,
+            0.002937499899417162,
+            0.002990234410390258,
+            0.003069335827603936,
+            0.003148437477648258,
+            0.0031533814035356045,
+            0.0031552352011203766,
+            0.003155930433422327,
+            0.0031569732818752527,
+            0.0031580161303281784,
+            0.003158032428473234,
+            0.003158038714900613,
+            0.0031580477952957153,
+            0.00315804872661829,
+            0.0031580489594489336,
+            0.003158049425110221,
+            0.003158050123602152,
+            0.003158050123602152,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955,
+            0.0031580503564327955
+          ],
+          "frames": 45,
+          "time_period": 0.0031580503564327955
+        }
+      ],
+      "sha256_before": "84d8c5dd89db43cb450561db6fce2caf6e84bc492f9ebd7ca3b60a4c6a9ef710",
+      "unchanged": true
+    }
+  ]
+}

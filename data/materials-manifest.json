@@ -1,0 +1,1021 @@
+{
+  "project": "magnetic-soft-capsule-robot",
+  "date": "2026-11-12",
+  "release_tag": "v1.0.0-materials",
+  "copied_originals": [
+    {
+      "original_path": "jiaonang.STEP",
+      "distribution": "repository",
+      "path": "cad/jiaonang.STEP",
+      "bytes": 171215,
+      "sha256": "09ef3f60b54db11ac774873eb06c3dab7f6447148083976297ae8f0fdad65c95"
+    },
+    {
+      "original_path": "jn1/jn.STEP",
+      "distribution": "repository",
+      "path": "cad/simulation-variants/jn.STEP",
+      "bytes": 36544,
+      "sha256": "259ae16a603a0bef23758f0fb6aa52da7be8c3a7b4c0a386450876b5202fc2eb"
+    },
+    {
+      "original_path": "jn1/jn1.STEP",
+      "distribution": "repository",
+      "path": "cad/simulation-variants/jn1.STEP",
+      "bytes": 173022,
+      "sha256": "f08bdd25b08779bc80c4108b77394c2a20d1f15535aeb96a76b18236741fc7b8"
+    },
+    {
+      "original_path": "jn1/jn2.STEP",
+      "distribution": "repository",
+      "path": "cad/simulation-variants/jn2.STEP",
+      "bytes": 164329,
+      "sha256": "ed49e4126a7c0fa25beaa4e08620d472cdf031d17be0398c0f4a95272a481189"
+    },
+    {
+      "original_path": "jn1/temp-jn-new.sat",
+      "distribution": "repository",
+      "path": "cad/simulation-variants/temp-jn-new.sat",
+      "bytes": 63085,
+      "sha256": "29a7e02d25a10662a7f4e18c5c0ecfcba3ab8bfa5c1e53316bd9c4427cd0f924"
+    },
+    {
+      "original_path": "jn1/temp-jn2-new.sat",
+      "distribution": "repository",
+      "path": "cad/simulation-variants/temp-jn2-new.sat",
+      "bytes": 206554,
+      "sha256": "6801413d686a4375b9daaf7273d5a50210c99a753c42a453379c904d3c7e6263"
+    },
+    {
+      "original_path": "jn1/uMag.for",
+      "distribution": "repository",
+      "path": "simulation/abaqus/uMag.for",
+      "bytes": 37297,
+      "sha256": "20f97ab2a9da940a0b0858975c2d14df39a35a7dfe6083af2eda03d4b5910d32"
+    },
+    {
+      "original_path": "jn1/jn_100MT_input.inp",
+      "distribution": "repository",
+      "path": "simulation/abaqus/jn_100MT_input.inp",
+      "bytes": 11295,
+      "sha256": "a58d2b8feb152c94d6b0a5d58bcd866d8f090c136d10e3be34af94062ea828f1"
+    },
+    {
+      "original_path": "jn1/Node.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Node.txt",
+      "bytes": 276282,
+      "sha256": "681d7111a5d3f215773f0818a51af838394640e793c7905e22c360c238044fff"
+    },
+    {
+      "original_path": "jn1/Element.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Element.txt",
+      "bytes": 164845,
+      "sha256": "46724bde6f0c6efadc5daaf7f87caf5a86c70621c54b5008d4de8fe33c5c8d6a"
+    },
+    {
+      "original_path": "jn1/ElDummy1.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/ElDummy1.txt",
+      "bytes": 85108,
+      "sha256": "e0e2f1f8e47059597d078fed9a416374e5e6beb75614bfc28f1b439dbbd9057b"
+    },
+    {
+      "original_path": "jn1/ElDummy2.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/ElDummy2.txt",
+      "bytes": 87085,
+      "sha256": "d3a6987400b026efa292deb09d3492fdc91ec0bfee071ee3bbb5be72e25e4079"
+    },
+    {
+      "original_path": "jn1/Nset1.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Nset1.txt",
+      "bytes": 15720,
+      "sha256": "d19d9df7fda145e9f0d0e55c69332f18fc820270667822f99226132a67e4bbb6"
+    },
+    {
+      "original_path": "jn1/Nset2.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Nset2.txt",
+      "bytes": 16751,
+      "sha256": "5f30ec410cf2859f6f3be13c4705d8060de6b8f7c42ecd0d81fecc9af9606687"
+    },
+    {
+      "original_path": "jn1/Elset1.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Elset1.txt",
+      "bytes": 9235,
+      "sha256": "d3f02563335ad5b73b1aa9f84b7440ce3ff2f70a4f7f1154b93b4076ba6cd0a7"
+    },
+    {
+      "original_path": "jn1/Elset2.txt",
+      "distribution": "repository",
+      "path": "simulation/abaqus/Elset2.txt",
+      "bytes": 9563,
+      "sha256": "48c8be2d0cbae73d5425c5db76907d07967f51c980a440c2c75d0bfdede3974e"
+    },
+    {
+      "original_path": "jn1/Job-1.inp",
+      "distribution": "repository",
+      "path": "simulation/abaqus/cae-export/Job-1.inp",
+      "bytes": 500114,
+      "sha256": "e7d12815893dee2dddc2571caa87396774cdaf6221b9ab8237bb93ce257d2bde"
+    },
+    {
+      "original_path": "jn1/Job-KONG.inp",
+      "distribution": "repository",
+      "path": "simulation/abaqus/cae-export/Job-KONG.inp",
+      "bytes": 1057361,
+      "sha256": "11e18a23b727f5d2a61ac1244a2af5262686b9d08e786fb88c69f3964084342b"
+    },
+    {
+      "original_path": "jn1/jn_100MT_input.sta",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn_100MT_input.sta",
+      "bytes": 1123,
+      "sha256": "f79c5165eceb9e89c2e9e316b3cc969c44fbbbe01a1ede6684e4357a5dc75d4b"
+    },
+    {
+      "original_path": "jn1/jn_100MT_input.msg",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn_100MT_input.msg",
+      "bytes": 26330,
+      "sha256": "aa7509798a47ba8ae78dadce8dd80538a1b4fb75246e1a2734d4790f1f57fd3e"
+    },
+    {
+      "original_path": "jn1/jn_100MT_input.log",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn_100MT_input.log",
+      "bytes": 1212,
+      "sha256": "ce1b77fb63064580a2149e399dd3e248344b49a029bf0a5a40fb68cb6710b09f"
+    },
+    {
+      "original_path": "jn1/jn_100MT_input.dat",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn_100MT_input.dat",
+      "bytes": 18684,
+      "sha256": "129b69aef4227a2f7c2db3649fdbaf7c98a88682e9485a35bbc10ab5fc7608d2"
+    },
+    {
+      "original_path": "jn1/jn0_100MT_input-1.sta",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn0_100MT_input-1.sta",
+      "bytes": 5471,
+      "sha256": "37434faa238dd13e26475f4ec0c55379d0b4a03598b91a79cab59e7dcd10651c"
+    },
+    {
+      "original_path": "jn1/jn0_100MT_input-1.msg",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn0_100MT_input-1.msg",
+      "bytes": 316327,
+      "sha256": "a5bf9bd61e27fd28925ed1e747e7f8e929a9c6a90a0b061ce6e765a0cf7eccc6"
+    },
+    {
+      "original_path": "jn1/jn0_100MT_input-1.log",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn0_100MT_input-1.log",
+      "bytes": 1325,
+      "sha256": "10439bef4f90e7e8dd2749aed8488d9026d88d5f667b04b60394a6cc3f86f571"
+    },
+    {
+      "original_path": "jn1/jn0_100MT_input-1.dat",
+      "distribution": "repository",
+      "path": "simulation/abaqus/logs/jn0_100MT_input-1.dat",
+      "bytes": 16364,
+      "sha256": "c3c6f55464e50ccc4b32ad95a7c95040bc165a4391c8610ba205711dd2bc3724"
+    },
+    {
+      "original_path": "jn1/result_new/1.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/1.png",
+      "bytes": 34531,
+      "sha256": "0f290e48301298ed325f1bb022be782bc16bc5a88ac05e9dbbc15216cad215dd"
+    },
+    {
+      "original_path": "jn1/result_new/120.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/120.png",
+      "bytes": 32568,
+      "sha256": "e837410471e98fb651d995efac1f2affdb2eaace78732125165b4e7189d57465"
+    },
+    {
+      "original_path": "jn1/result_new/160.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/160.png",
+      "bytes": 32421,
+      "sha256": "0f2b578c942dd103ba90bcf51ee0e3e01bd7ed494491d699744d251c4074c215"
+    },
+    {
+      "original_path": "jn1/result_new/2.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/2.png",
+      "bytes": 30612,
+      "sha256": "9e0e02a3cab625d5fd4fbab05a37ed5fc5bce012b290144a526ace90e2d4206a"
+    },
+    {
+      "original_path": "jn1/result_new/200.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/200.png",
+      "bytes": 33334,
+      "sha256": "8c8dda438d1bc7fcca72741f0b572c95f5b2bc19e870d8a5deaf2b2fe4b70e14"
+    },
+    {
+      "original_path": "jn1/result_new/240.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/240.png",
+      "bytes": 32314,
+      "sha256": "c8793d96b220a1516f86d74e74f7c522473aeeb4fd02f8a3436c5b838cd5dba1"
+    },
+    {
+      "original_path": "jn1/result_new/280.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/280.png",
+      "bytes": 32425,
+      "sha256": "5fb5044f280834ba14739498892e793c7b3491817d8aaf710c1c444cce45c552"
+    },
+    {
+      "original_path": "jn1/result_new/320.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/320.png",
+      "bytes": 32929,
+      "sha256": "cdad29fc11188b612db0eff266aec9ee02846474c998e16844bbfcff7d055a14"
+    },
+    {
+      "original_path": "jn1/result_new/40.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/40.png",
+      "bytes": 32005,
+      "sha256": "1a47d415177d2d0575e955ffab788cee9d492e714f801fe433ed81d795026b65"
+    },
+    {
+      "original_path": "jn1/result_new/80.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/80.png",
+      "bytes": 32456,
+      "sha256": "877c59e9569629847a5ef3007a1e582bc8d77da0c945b06f9c1c32bd061eca30"
+    },
+    {
+      "original_path": "jn1/result_new/transform1.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/transform1.png",
+      "bytes": 35533,
+      "sha256": "6005a05c0bc812dc973dc4007a5f79aba538420f5fabdd23c8745e589c9481e0"
+    },
+    {
+      "original_path": "jn1/result_new/transform2.png",
+      "distribution": "repository",
+      "path": "simulation/results-preview/transform2.png",
+      "bytes": 30254,
+      "sha256": "8b3e9e67a7ac415fd248ea9b8901318b2a70b7826445f22b2bf11ec1754e48bb"
+    },
+    {
+      "original_path": "resume-bank/project-notes/capsule-magnetic-soft-robot/evidence/video-contact-sheet.jpg",
+      "distribution": "repository",
+      "path": "media/previews/all-video-samples.jpg",
+      "bytes": 434302,
+      "sha256": "64b4068f9baae9df492842cb3c0c951a25209f99319de3612c8c97ba70dc3e2c"
+    },
+    {
+      "original_path": "resume-bank/project-notes/capsule-magnetic-soft-robot/evidence/video-4-sample-2.jpg",
+      "distribution": "repository",
+      "path": "media/previews/curved-pipe.jpg",
+      "bytes": 39901,
+      "sha256": "b70b53ad6d4a90ebe82187d96ea286c93ea20f6fabbc08a2b7bd7b2bb6dc4dfe"
+    },
+    {
+      "original_path": "resume-bank/project-notes/capsule-magnetic-soft-robot/evidence/video-5-sample-3.jpg",
+      "distribution": "repository",
+      "path": "media/previews/active-helical.jpg",
+      "bytes": 29556,
+      "sha256": "283977bb0c5875d7464cc97cbef4bb8a099fd3d57452d15bfe7d800b029e4d6d"
+    },
+    {
+      "original_path": "resume-bank/project-notes/capsule-magnetic-soft-robot/evidence/video-6-sample-2.jpg",
+      "distribution": "repository",
+      "path": "media/previews/passive-peristalsis.jpg",
+      "bytes": 41690,
+      "sha256": "8364ec01094c17bd69a09867ea5eea0240d031573936bd364db7c55aa9909b0b"
+    },
+    {
+      "original_path": "验收材料/制造视频.mp4",
+      "distribution": "release",
+      "path": "fabrication-overview.mp4",
+      "bytes": 31326016,
+      "sha256": "d846ac8a41b8b677d69a3833558c9db289c09873dcc97c037bf04f044837463a"
+    },
+    {
+      "original_path": "验收材料/复杂管道运动视频.mp4",
+      "distribution": "release",
+      "path": "curved-pipe-motion.mp4",
+      "bytes": 23146690,
+      "sha256": "e98152b5a18389de78ff161a658b4c4502fd741176fcdf689b9ac697cb20617e"
+    },
+    {
+      "original_path": "验收材料/螺旋推进运动演示.mp4",
+      "distribution": "release",
+      "path": "helical-propulsion.mp4",
+      "bytes": 4694917,
+      "sha256": "7a2d37dfae56eb71970b3be57a69350e7c330325e8b60ff1eafeeefd941fc309"
+    },
+    {
+      "original_path": "验收材料/被动运动实验.mp4",
+      "distribution": "release",
+      "path": "passive-peristalsis.mp4",
+      "bytes": 2499643,
+      "sha256": "3d99a3186d8640a3df086a6c076372c27f653de7965a4b19641f51604fd27f2d"
+    },
+    {
+      "original_path": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_制造过程视频.mp4",
+      "distribution": "release",
+      "path": "programmable-printing-process.mp4",
+      "bytes": 38176150,
+      "sha256": "1c13c0297dc1c12a45a236d60a227f117ab4d57715d28db5b667d0d96ca15cb7"
+    },
+    {
+      "original_path": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_结果检测过程视频.mp4",
+      "distribution": "release",
+      "path": "curved-pipe-and-release-demo.mp4",
+      "bytes": 53606915,
+      "sha256": "06be0ac87d3ab7ad676eaa0f3b6336b80b8c7ee1a883445ba698ac86fbdb62a5"
+    },
+    {
+      "original_path": "验收材料/01_陈纪坤_2022110697_ZX_LW.pdf",
+      "distribution": "release",
+      "path": "thesis-archived.pdf",
+      "bytes": 4370161,
+      "sha256": "9ebb5f3abc3dbad6b4fdafaa871b8138851c1d303a665c374057791bd11d4b30"
+    }
+  ],
+  "release_assets": [
+    {
+      "name": "abaqus-jn1-original.zip",
+      "bytes": 131286996,
+      "sha256": "16f8cc43dcae088ec2ce9c639a91d9506d512a15974b732b90e7ecfe1960e888",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/abaqus-jn1-original.zip"
+    },
+    {
+      "name": "curved-pipe-and-release-demo.mp4",
+      "bytes": 53606915,
+      "sha256": "06be0ac87d3ab7ad676eaa0f3b6336b80b8c7ee1a883445ba698ac86fbdb62a5",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/curved-pipe-and-release-demo.mp4"
+    },
+    {
+      "name": "curved-pipe-motion.mp4",
+      "bytes": 23146690,
+      "sha256": "e98152b5a18389de78ff161a658b4c4502fd741176fcdf689b9ac697cb20617e",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/curved-pipe-motion.mp4"
+    },
+    {
+      "name": "fabrication-overview.mp4",
+      "bytes": 31326016,
+      "sha256": "d846ac8a41b8b677d69a3833558c9db289c09873dcc97c037bf04f044837463a",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/fabrication-overview.mp4"
+    },
+    {
+      "name": "helical-propulsion.mp4",
+      "bytes": 4694917,
+      "sha256": "7a2d37dfae56eb71970b3be57a69350e7c330325e8b60ff1eafeeefd941fc309",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/helical-propulsion.mp4"
+    },
+    {
+      "name": "passive-peristalsis.mp4",
+      "bytes": 2499643,
+      "sha256": "3d99a3186d8640a3df086a6c076372c27f653de7965a4b19641f51604fd27f2d",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/passive-peristalsis.mp4"
+    },
+    {
+      "name": "programmable-printing-process.mp4",
+      "bytes": 38176150,
+      "sha256": "1c13c0297dc1c12a45a236d60a227f117ab4d57715d28db5b667d0d96ca15cb7",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/programmable-printing-process.mp4"
+    },
+    {
+      "name": "thesis-and-acceptance-originals.zip",
+      "bytes": 28846706,
+      "sha256": "dc7064cf1166699699eb1a7ad984fad6c81c7f3e546d0a2c7a2a9645f4590bd3",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/thesis-and-acceptance-originals.zip"
+    },
+    {
+      "name": "thesis-archived.pdf",
+      "bytes": 4370161,
+      "sha256": "9ebb5f3abc3dbad6b4fdafaa871b8138851c1d303a665c374057791bd11d4b30",
+      "download_url": "https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/thesis-archived.pdf"
+    }
+  ],
+  "archive_members": [
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/ElDummy1.txt",
+      "bytes": 85108,
+      "sha256": "e0e2f1f8e47059597d078fed9a416374e5e6beb75614bfc28f1b439dbbd9057b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/ElDummy2.txt",
+      "bytes": 87085,
+      "sha256": "d3a6987400b026efa292deb09d3492fdc91ec0bfee071ee3bbb5be72e25e4079"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Element.txt",
+      "bytes": 164845,
+      "sha256": "46724bde6f0c6efadc5daaf7f87caf5a86c70621c54b5008d4de8fe33c5c8d6a"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Elset1.txt",
+      "bytes": 9235,
+      "sha256": "d3f02563335ad5b73b1aa9f84b7440ce3ff2f70a4f7f1154b93b4076ba6cd0a7"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Elset2.txt",
+      "bytes": 9563,
+      "sha256": "48c8be2d0cbae73d5425c5db76907d07967f51c980a440c2c75d0bfdede3974e"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn.STEP",
+      "bytes": 36544,
+      "sha256": "259ae16a603a0bef23758f0fb6aa52da7be8c3a7b4c0a386450876b5202fc2eb"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.com",
+      "bytes": 3630,
+      "sha256": "1a0baa8da386886e93e6031cc105c8cc7d5ee087101421669f0a8aae8f228d09"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.dat",
+      "bytes": 16364,
+      "sha256": "c3c6f55464e50ccc4b32ad95a7c95040bc165a4391c8610ba205711dd2bc3724"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.ipm",
+      "bytes": 70761,
+      "sha256": "0bfeaa8515e86409a510870c439547ad40d15deb0ddc13b28cec0f570feb46da"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.log",
+      "bytes": 1325,
+      "sha256": "10439bef4f90e7e8dd2749aed8488d9026d88d5f667b04b60394a6cc3f86f571"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.msg",
+      "bytes": 316327,
+      "sha256": "a5bf9bd61e27fd28925ed1e747e7f8e929a9c6a90a0b061ce6e765a0cf7eccc6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.odb",
+      "bytes": 124887244,
+      "sha256": "84d8c5dd89db43cb450561db6fce2caf6e84bc492f9ebd7ca3b60a4c6a9ef710"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.par",
+      "bytes": 1289,
+      "sha256": "c5ed6225b55ee3ea6071a642673e6dec49f3f45c6e76ceb4e7897941208a6d9f"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.pes",
+      "bytes": 1441519,
+      "sha256": "d882ecb912ce17f7daf67e64001f2e68234c77787034a576f828c3f63a380da6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.pmg",
+      "bytes": 163,
+      "sha256": "fe7ae88001696c6a47aa5a629e4f06c082d2225d08a71599a6587dc137b51aba"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.prt",
+      "bytes": 317316,
+      "sha256": "66124a43914f23afe3eb042381e1c9b087e9ffea1d25271820be324080c8ca89"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn0_100MT_input-1.sta",
+      "bytes": 5471,
+      "sha256": "37434faa238dd13e26475f4ec0c55379d0b4a03598b91a79cab59e7dcd10651c"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn1.cae",
+      "bytes": 2744320,
+      "sha256": "3c5cdbe8a67b737472d04b3e2c3a11701c6b845e770b8ea3f4ccbb758e9bdabe"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn1.jnl",
+      "bytes": 1352975,
+      "sha256": "64a4f8d6c9e4469abd331e108d7e92402f07a6b2835c53ebcc2c2953d07e3d15"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn1.STEP",
+      "bytes": 173022,
+      "sha256": "f08bdd25b08779bc80c4108b77394c2a20d1f15535aeb96a76b18236741fc7b8"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn2.STEP",
+      "bytes": 164329,
+      "sha256": "ed49e4126a7c0fa25beaa4e08620d472cdf031d17be0398c0f4a95272a481189"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.com",
+      "bytes": 3369,
+      "sha256": "ff8aeff62cb127bd0e045088c2f416d440b06c64956c798a153feba3b4f7b60e"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.dat",
+      "bytes": 18684,
+      "sha256": "129b69aef4227a2f7c2db3649fdbaf7c98a88682e9485a35bbc10ab5fc7608d2"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.inp",
+      "bytes": 11295,
+      "sha256": "a58d2b8feb152c94d6b0a5d58bcd866d8f090c136d10e3be34af94062ea828f1"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.ipm",
+      "bytes": 14976,
+      "sha256": "97186c7dfb0119e7beda89fcb26f14db27a59740d9e289de890e3207089bc33d"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.log",
+      "bytes": 1212,
+      "sha256": "ce1b77fb63064580a2149e399dd3e248344b49a029bf0a5a40fb68cb6710b09f"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.msg",
+      "bytes": 26330,
+      "sha256": "aa7509798a47ba8ae78dadce8dd80538a1b4fb75246e1a2734d4790f1f57fd3e"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.odb",
+      "bytes": 15679544,
+      "sha256": "82f3daadd38e9dc3083fef7f69b3ea0146d3c5e5af0f5604f3102163efbd6522"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.par",
+      "bytes": 1289,
+      "sha256": "dbb1036a3ad7dccbd3aee3481fab85ee69be6cee8990c21ccd7261dda42244ae"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.pes",
+      "bytes": 674801,
+      "sha256": "3ae19ccdb11c2ac05e4b2ec1220794fb8fd45e4e9e73bb43df8e0098c984bd77"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.pmg",
+      "bytes": 163,
+      "sha256": "fe7ae88001696c6a47aa5a629e4f06c082d2225d08a71599a6587dc137b51aba"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.prt",
+      "bytes": 158673,
+      "sha256": "9ab73b20eca93e02a0f062b15971959341d007e57288b0f3e390064a50f45088"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/jn_100MT_input.sta",
+      "bytes": 1123,
+      "sha256": "f79c5165eceb9e89c2e9e316b3cc969c44fbbbe01a1ede6684e4357a5dc75d4b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Job-1.inp",
+      "bytes": 500114,
+      "sha256": "e7d12815893dee2dddc2571caa87396774cdaf6221b9ab8237bb93ce257d2bde"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Job-KONG.inp",
+      "bytes": 1057361,
+      "sha256": "11e18a23b727f5d2a61ac1244a2af5262686b9d08e786fb88c69f3964084342b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Node.txt",
+      "bytes": 276282,
+      "sha256": "681d7111a5d3f215773f0818a51af838394640e793c7905e22c360c238044fff"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Nset1.txt",
+      "bytes": 15720,
+      "sha256": "d19d9df7fda145e9f0d0e55c69332f18fc820270667822f99226132a67e4bbb6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/Nset2.txt",
+      "bytes": 16751,
+      "sha256": "5f30ec410cf2859f6f3be13c4705d8060de6b8f7c42ecd0d81fecc9af9606687"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1000mT.png",
+      "bytes": 74209,
+      "sha256": "f9fa1c0c5e08dd756cc591b019fe9f3fa04b9b4dd8cfcdf54822bbf6405c51db"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/100mT.png",
+      "bytes": 68561,
+      "sha256": "61ebae3878bf7e07be42ebaee438f7522122c40f66f840d71bd3c410a5cbffc6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1050mT.png",
+      "bytes": 74974,
+      "sha256": "46709ae82b5b9663bbedc92f141e1df301bfedbba45b7fd793c6efcfe594528b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1100mT.png",
+      "bytes": 75331,
+      "sha256": "f508b07d29bf8a09f065f16b986457a1c15d4bdd5ba31e4ac037a828b4338d8e"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1150mT.png",
+      "bytes": 79557,
+      "sha256": "192973640fbd1a731b8ac28715c5570d0e791c48f60cb730560c9e82ea2b49f4"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1200mT.png",
+      "bytes": 75176,
+      "sha256": "aa09aed68125e6b988a9a82f23d994db7444f2f830b14b15711c8982a157cd65"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1250mT.png",
+      "bytes": 75724,
+      "sha256": "f7576375c6dfba4d7ea3664f41aa86b2943b2abf511c3acec50b1d2524dd9baf"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1300mT.png",
+      "bytes": 76562,
+      "sha256": "ee2d072e17d0019edbea63734cfaa0f45508ce673ed841b1e609dd6de4b7886e"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1350mT.png",
+      "bytes": 75544,
+      "sha256": "8087ccab64d4a98815bed486aa2dcbbada13c061c4529f16554e6432479e4704"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1400mT.png",
+      "bytes": 75321,
+      "sha256": "1e0487b32c5994309429c30b4653daf65c9e23ca1311d24ed41685372eab625b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1450mT.png",
+      "bytes": 76288,
+      "sha256": "92658a6e9437392b2647e19a5c25c15e45eacac524264b1574fe396a280b0e1f"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/1500mT.png",
+      "bytes": 76630,
+      "sha256": "2f18c0f97c09d551ec0dbacf8b95f59243fa1f47067ded81b6707014ba53ee18"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/150mT.png",
+      "bytes": 74801,
+      "sha256": "54ada26a790833b017a04da23603b3952382dc65a16c54dc9c125b1a97b1cb2d"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/200mT.png",
+      "bytes": 69912,
+      "sha256": "34ab91c58fa1b3544b9985a0d0acbf34330bc11eec992a6b2be22b616d58eee7"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/250mT.png",
+      "bytes": 70396,
+      "sha256": "7a331d91c5210ab61c1b27e55ccb172dbb5209a5c18bed867b16820e78ccbd70"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/300mT.png",
+      "bytes": 71101,
+      "sha256": "72f81e0494cd2e308071e34f084b25f67c6970063910c6f7189f5b4f34fb6157"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/350mT.png",
+      "bytes": 71611,
+      "sha256": "95dd3ebc4a49cf28072596abac88d2c312e42e82e83203d4f5bd5095429ccc7f"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/400mT.png",
+      "bytes": 72145,
+      "sha256": "d07f89935049bce3d8229483accf58aba7102f1d1a6647e83d25da50e9432b73"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/450mT.png",
+      "bytes": 72668,
+      "sha256": "ec79a2234154c383e25342c0cb517b15ef74c1d8ae483b3c05021f05ede7b5ca"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/500mT.png",
+      "bytes": 72340,
+      "sha256": "51b88d82b2994d89630c2afed74df7c7285ee954ef60b7c1aef5a48c12b69b2f"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/50mT.png",
+      "bytes": 70144,
+      "sha256": "2ef347b79cfcdb87d1753a88364c5592461987181bc9ee9fd94bfe32dcaa02ef"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/550mT.png",
+      "bytes": 71871,
+      "sha256": "43053a23992b2bd07cbaead190f07199e28e1bdb49420a5ada1cb9934b6c4bc0"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/600mT.png",
+      "bytes": 72758,
+      "sha256": "70c5cd471c4e0e96ae84511e923f6d6ff3ef16073f5bcc0ca1abba9aad343174"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/650mT.png",
+      "bytes": 72903,
+      "sha256": "f79c34f54b1983b88e2b5b4d8e1cf55413f21554b6f6effdbf537dff7ebf8f69"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/700mT.png",
+      "bytes": 75686,
+      "sha256": "c75c01e022ad9fb1745f773f89d80b0245d1e1245aadad6e624769201c7a309b"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/750mT.png",
+      "bytes": 76194,
+      "sha256": "56269f9bbc0ba35d388514ca5393bbd62f5d1abdd40dcf23168343eb27ab0ac6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/800mT.png",
+      "bytes": 74361,
+      "sha256": "3a92c3a0da5d73bd0fd79506060d1cf11200208b498ed89ae5ae1990397904b7"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/850mT.png",
+      "bytes": 74645,
+      "sha256": "d244d8310e4c65452cdbcf7c01dae3e1ae9ef7f2582c3a0a9d96ffc2bb348087"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/900mT.png",
+      "bytes": 73242,
+      "sha256": "8dd302373d11bf2be9f73e4d7b4742108308a5259dbf3ab8bfb293f214b136de"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/950mT.png",
+      "bytes": 74861,
+      "sha256": "3c1a3d7120fef7313914b9c15fee56c898674f674e65f78588556cd133cc24e5"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/change.png",
+      "bytes": 31044,
+      "sha256": "2cf58a7a498366acde15205e38650d4d731821a59d9f364d95b690f306f68857"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/kai.png",
+      "bytes": 74282,
+      "sha256": "3c775a4d99c829dd5f01c730ece63245f477be2234949a30ced2bf055e9f7052"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/kaikou.png",
+      "bytes": 78478,
+      "sha256": "add10753e679d49084d73c7286c17bf17db17c25c00087349efc797614bbd5db"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/le.png",
+      "bytes": 71666,
+      "sha256": "b82e512427870c620a29e0016889daa1c56a659241911cd2b4797561d043a6c6"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result/Untransformed.png",
+      "bytes": 33874,
+      "sha256": "502f0d6dc47a10ac4e20ab91dcc119d6d02a5cd0da859184506ca64f2e95d975"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/1.png",
+      "bytes": 34531,
+      "sha256": "0f290e48301298ed325f1bb022be782bc16bc5a88ac05e9dbbc15216cad215dd"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/120.png",
+      "bytes": 32568,
+      "sha256": "e837410471e98fb651d995efac1f2affdb2eaace78732125165b4e7189d57465"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/160.png",
+      "bytes": 32421,
+      "sha256": "0f2b578c942dd103ba90bcf51ee0e3e01bd7ed494491d699744d251c4074c215"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/2.png",
+      "bytes": 30612,
+      "sha256": "9e0e02a3cab625d5fd4fbab05a37ed5fc5bce012b290144a526ace90e2d4206a"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/200.png",
+      "bytes": 33334,
+      "sha256": "8c8dda438d1bc7fcca72741f0b572c95f5b2bc19e870d8a5deaf2b2fe4b70e14"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/240.png",
+      "bytes": 32314,
+      "sha256": "c8793d96b220a1516f86d74e74f7c522473aeeb4fd02f8a3436c5b838cd5dba1"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/280.png",
+      "bytes": 32425,
+      "sha256": "5fb5044f280834ba14739498892e793c7b3491817d8aaf710c1c444cce45c552"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/320.png",
+      "bytes": 32929,
+      "sha256": "cdad29fc11188b612db0eff266aec9ee02846474c998e16844bbfcff7d055a14"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/40.png",
+      "bytes": 32005,
+      "sha256": "1a47d415177d2d0575e955ffab788cee9d492e714f801fe433ed81d795026b65"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/80.png",
+      "bytes": 32456,
+      "sha256": "877c59e9569629847a5ef3007a1e582bc8d77da0c945b06f9c1c32bd061eca30"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/transform1.png",
+      "bytes": 35533,
+      "sha256": "6005a05c0bc812dc973dc4007a5f79aba538420f5fabdd23c8745e589c9481e0"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/result_new/transform2.png",
+      "bytes": 30254,
+      "sha256": "8b3e9e67a7ac415fd248ea9b8901318b2a70b7826445f22b2bf11ec1754e48bb"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/temp-jn-new.sat",
+      "bytes": 63085,
+      "sha256": "29a7e02d25a10662a7f4e18c5c0ecfcba3ab8bfa5c1e53316bd9c4427cd0f924"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/temp-jn2-new.sat",
+      "bytes": 206554,
+      "sha256": "6801413d686a4375b9daaf7273d5a50210c99a753c42a453379c904d3c7e6263"
+    },
+    {
+      "archive": "abaqus-jn1-original.zip",
+      "member": "jn1/uMag.for",
+      "bytes": 37297,
+      "sha256": "20f97ab2a9da940a0b0858975c2d14df39a35a7dfe6083af2eda03d4b5910d32"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(1)开题报告.pdf",
+      "bytes": 3221609,
+      "sha256": "09e5d8eac44154695d3f45151d9ab2bdc5b98b3f35c92852969147426d2a6036"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(2)中期报告.pdf",
+      "bytes": 1123645,
+      "sha256": "eae0a03c04d610548f1f61edffe01d49a1dc89c6b2c1bcc78daf9b0427c4be61"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(3)过程管理记录表(含任务书).pdf",
+      "bytes": 542158,
+      "sha256": "143a199003423b950bb9ae09bc374dbc9f4e7041e735fdec9753832a466361f2"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(4)本科答辩专家意见修改说明.pdf",
+      "bytes": 471681,
+      "sha256": "294fe005cf5aba02699b2e8f9bf73c5d699e5e8d1f692a75e9c21e942399c112"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_制造对象零件图.pdf",
+      "bytes": 79313,
+      "sha256": "ccebb3ce90d4e5c98d4efb9b08facee7f1a2f90d61fe99c112d5632366b971f4"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_制造工艺说明文件.pdf",
+      "bytes": 324754,
+      "sha256": "b921e34df33111ef2c77786a787c75cf4dbb5bab408fa5f2c356f282f1861e94"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_CL/(5)技术资料_制造系统照片.pdf",
+      "bytes": 782124,
+      "sha256": "cabf060f5f946d15a7333d7a1222f891b55fbc331f174f947b673ed00493ae98"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/01_陈纪坤_2022110697_ZX_LW.pdf",
+      "bytes": 4370161,
+      "sha256": "9ebb5f3abc3dbad6b4fdafaa871b8138851c1d303a665c374057791bd11d4b30"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/2022110697-陈纪坤-胶囊式磁性软体机器人设计制造与运动研究.docx",
+      "bytes": 14761451,
+      "sha256": "4ab80dac77b43eb22704fa0e1da6b621dd0434f971d64420f49d220bd66311ee"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/2022110697-陈纪坤-胶囊式磁性软体机器人设计制造与运动研究.pdf",
+      "bytes": 3426015,
+      "sha256": "f93b2bba926cf2e673f2cc071726cae567a8b1544802b4f4060199519d7df614"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/制造对象封面.docx",
+      "bytes": 38133,
+      "sha256": "1f5069db5a54878002255b7f375718a8359173c28e52019cdb84e93032e0af20"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/制造工艺说明文件.docx",
+      "bytes": 51488,
+      "sha256": "e34cce2a91945559e316fb8a72e138ef0b3735bddb0d9d03979d756f39394772"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/制造系统照片.docx",
+      "bytes": 1108799,
+      "sha256": "dcffd3ac9f18ec05fc4d728d818682c039897928f9aee46747b42e2e090e43ba"
+    },
+    {
+      "archive": "thesis-and-acceptance-originals.zip",
+      "member": "验收材料/本科毕业论文（设计）结题验收记录表.docx",
+      "bytes": 35270,
+      "sha256": "9b9e069f731e19b0d843f798701bb78e597c38d09b999c3e6f9298bfd9c23226"
+    }
+  ],
+  "verification": "Copies checked against source SHA-256; ZIP CRC checked. Sources unchanged."
+}

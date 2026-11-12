@@ -1,0 +1,459 @@
+{
+  "inspection_date": "2026-11-12",
+  "operation": "historical-source/log/ODB read-only inspection; no solve or source mutation",
+  "claim_status": "historical DEBUG evidence; no engineering validation/signoff",
+  "fortran_attribution": {
+    "provided_by": "Shawn A. Chester, August 2017",
+    "modified_by": "Ruike Zhao",
+    "project_specific_changes": "not established by a baseline diff"
+  },
+  "constitutive_model": {
+    "elasticity": "compressible Neo-Hookean",
+    "magnetic_term_in_first_Piola": "-B tensor_product M0",
+    "element": "U3, 8-node, 3 displacement DOF per node",
+    "integration_points": 8,
+    "anti_locking": "F-bar",
+    "G_Pa": 104000,
+    "K_Pa": 728000,
+    "M0_A_per_m": [
+      [
+        7700,
+        0,
+        0
+      ],
+      [
+        -7700,
+        0,
+        0
+      ]
+    ],
+    "field": "prescribed uniform +z; no self-consistent magnetic PDE"
+  },
+  "field_magnitude_issue": {
+    "job_name": "jn_100MT_input",
+    "nominal_parameter_T": 0.32,
+    "amplitude_points": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0.32
+      ]
+    ],
+    "declared_step_end": 0.1,
+    "initial_field_T": 0.32,
+    "field4_magnitude": 1.0,
+    "inferred_step_end_T_under_default_tabular_step_time": 0.032,
+    "confirmation": "inference from .inp and retained .pes; no FV output in ODB",
+    "image320_max_U_label": 0.0002229,
+    "odb_last_frame_diagnostic_max_U": 0.0002229195524705574,
+    "use_of_displacement": "source matching only; not a validated QoI"
+  },
+  "mesh_comparison": {
+    "dummy_id_offset": 100000,
+    "dummy_exact_connectivity_match_count": 3094,
+    "real_element_count": 3094,
+    "dummy_element_count": 3094,
+    "real_nodes_all_defined": true,
+    "real_element_node_count_distribution": {
+      "8": 3094
+    },
+    "node_set_intersection_count": 394,
+    "node_set_union_covers_all": true,
+    "element_set_intersection_count": 0,
+    "element_set_union_covers_real": true,
+    "job1_nodes_exactly_equal_include": true,
+    "job1_element_connectivity_exactly_equal_U3": true
+  },
+  "job_status": {
+    "jn_100MT_input": {
+      "solver_completed": true,
+      "increments": 11,
+      "cutbacks": 0,
+      "iterations": 14,
+      "input_warnings": 20,
+      "analysis_warnings": 14,
+      "errors": 0,
+      "main_warning": "node6 DOF2 numerical singularity",
+      "expected_end_time": 0.1
+    },
+    "jn0_100MT_input-1": {
+      "solver_completed": false,
+      "increments_reported": 44,
+      "cutbacks": 32,
+      "iterations": 271,
+      "input_warnings": 10,
+      "analysis_warnings": 43,
+      "errors": 2,
+      "terminal_error": "TIME INCREMENT REQUIRED IS LESS THAN THE MINIMUM SPECIFIED",
+      "expected_end_time": 0.1,
+      "last_converged_time": 0.0031580503564327955,
+      "retained_nominal_magnetic_parameter_T": 0.05
+    }
+  },
+  "odb_read_only_evidence": {
+    "interpreter": "2.7.15 (default, May 29 2021, 06:59:28) [MSC v.1928 64 bit (AMD64)]",
+    "operation": "read existing ODB with readOnly=True; no solve",
+    "databases": [
+      {
+        "odb_attributes": {
+          "isReadOnly": true,
+          "name": "jn1/jn_100MT_input.odb",
+          "description": "DDB object"
+        },
+        "name": "jn_100MT_input",
+        "sha256_after": "82f3daadd38e9dc3083fef7f69b3ea0146d3c5e5af0f5604f3102163efbd6522",
+        "job_data": {
+          "machineName": "",
+          "creationTime": "Fri May 15 14:26:48 GMT+08:00 2026",
+          "precision": "SINGLE_PRECISION",
+          "modificationTime": "Fri May 15 14:26:48 GMT+08:00 2026",
+          "version": "Abaqus/Standard 2022",
+          "analysisCode": "ABAQUS_STANDARD"
+        },
+        "instances": [
+          {
+            "elements": 6188,
+            "name": "PART-1-1",
+            "element_sets": {
+              "_S_SURF-1_S3": 106,
+              "PART-2": 1574,
+              "_S_SURF-1_S5": 60,
+              "PART-1": 1520,
+              "BC-SET-1": 40,
+              "_M_SURF-1_S4": 720,
+              "BC-SET-2": 52,
+              "ELDUMMY2": 1574,
+              "ELDUMMY1": 1520
+            },
+            "bounding_box": [
+              [
+                -0.004621224943548441,
+                0.004621224943548441
+              ],
+              [
+                -0.010499999858438969,
+                0.0044994172640144825
+              ],
+              [
+                -0.004867859184741974,
+                0.004867859184741974
+              ]
+            ],
+            "element_types": {
+              "RNODE3D": 3094,
+              "C3D8": 3094
+            },
+            "node_sets": {
+              "BC-SET-1": 24,
+              "PART-1": 2590,
+              "BC-SET-2": 30,
+              "PART-2": 2760,
+              "NALL": 4956
+            },
+            "nodes": 4956
+          }
+        ],
+        "assembly_node_sets": {
+          " ALL NODES": 4956,
+          "WarnNodeAdjust": 242,
+          "WarnNodeCommonTiedPair": 12
+        },
+        "steps": [
+          {
+            "history_regions": {},
+            "name": "Deform",
+            "last_frame_description": "Increment     11: Step Time =   0.1000",
+            "diagnostic_last_frame_max_U_only_not_validated": {
+              "node": 3863,
+              "instance": "PART-1-1",
+              "components": [
+                0.00019543952657841146,
+                0.00010719406418502331,
+                -2.438778665236896e-06
+              ],
+              "magnitude_in_model_units": 0.0002229195524705574
+            },
+            "last_frame_fields": {
+              "LE": {
+                "values": 24752,
+                "description": "Logarithmic strain components",
+                "components": [
+                  "LE11",
+                  "LE22",
+                  "LE33",
+                  "LE12",
+                  "LE13",
+                  "LE23"
+                ]
+              },
+              "U": {
+                "values": 4956,
+                "description": "Spatial displacement",
+                "components": [
+                  "U1",
+                  "U2",
+                  "U3"
+                ]
+              },
+              "NE": {
+                "values": 24752,
+                "description": "Nominal strain components",
+                "components": [
+                  "NE11",
+                  "NE22",
+                  "NE33",
+                  "NE12",
+                  "NE13",
+                  "NE23"
+                ]
+              }
+            },
+            "frame_times": [
+              0.0,
+              0.0010000000474974513,
+              0.0020000000949949026,
+              0.0035000001080334187,
+              0.005750000011175871,
+              0.00912499986588955,
+              0.01418749988079071,
+              0.021781250834465027,
+              0.0331718735396862,
+              0.050257813185453415,
+              0.07588671892881393,
+              0.10000000149011612
+            ],
+            "frames": 12,
+            "time_period": 0.10000000149011612
+          }
+        ],
+        "sha256_before": "82f3daadd38e9dc3083fef7f69b3ea0146d3c5e5af0f5604f3102163efbd6522",
+        "unchanged": true
+      },
+      {
+        "odb_attributes": {
+          "isReadOnly": true,
+          "name": "jn1/jn0_100MT_input-1.odb",
+          "description": "DDB object"
+        },
+        "name": "jn0_100MT_input-1",
+        "sha256_after": "84d8c5dd89db43cb450561db6fce2caf6e84bc492f9ebd7ca3b60a4c6a9ef710",
+        "job_data": {
+          "machineName": "",
+          "creationTime": "Sun Feb 01 17:05:08 GMT+08:00 2026",
+          "precision": "SINGLE_PRECISION",
+          "modificationTime": "Sun Feb 01 17:05:08 GMT+08:00 2026",
+          "version": "Abaqus/Standard 2022",
+          "analysisCode": "ABAQUS_STANDARD"
+        },
+        "instances": [
+          {
+            "elements": 13568,
+            "name": "PART-1-1",
+            "element_sets": {
+              "__T0_JN-1_M_S5": 8,
+              "__T0_JN-1_M_S6": 2,
+              "PART-2": 3392,
+              "PART-1": 3392,
+              "BC-SET-1": 84,
+              "BC-SET-2": 84,
+              "ELDUMMY2": 3392,
+              "ELDUMMY1": 3392
+            },
+            "bounding_box": [
+              [
+                -0.004499923903495073,
+                0.004499923903495073
+              ],
+              [
+                -0.010499999858438969,
+                0.004497499205172062
+              ],
+              [
+                -0.004499923903495073,
+                0.004499923903495073
+              ]
+            ],
+            "element_types": {
+              "RNODE3D": 6784,
+              "C3D8": 6784
+            },
+            "node_sets": {
+              "_T0_JN-1_SN": 1,
+              "PART-2": 5421,
+              "PART-1": 5421,
+              "BC-SET-1": 44,
+              "BC-SET-2": 44,
+              "NALL": 10285
+            },
+            "nodes": 10285
+          }
+        ],
+        "assembly_node_sets": {
+          " ALL NODES": 10285,
+          "WarnNodeMissMainIntersect": 1
+        },
+        "steps": [
+          {
+            "history_regions": {},
+            "name": "Deform",
+            "last_frame_description": "Increment     44: Step Time =   3.1581E-03",
+            "diagnostic_last_frame_max_U_only_not_validated": {
+              "node": 11,
+              "instance": "PART-1-1",
+              "components": [
+                6.928136144779273e-07,
+                5.322733613866149e-07,
+                -1.4877670206914217e-09
+              ],
+              "magnitude_in_model_units": 8.736749350646278e-07
+            },
+            "last_frame_fields": {
+              "LE": {
+                "values": 54272,
+                "description": "Logarithmic strain components",
+                "components": [
+                  "LE11",
+                  "LE22",
+                  "LE33",
+                  "LE12",
+                  "LE13",
+                  "LE23"
+                ]
+              },
+              "U": {
+                "values": 10285,
+                "description": "Spatial displacement",
+                "components": [
+                  "U1",
+                  "U2",
+                  "U3"
+                ]
+              },
+              "NE": {
+                "values": 54272,
+                "description": "Nominal strain components",
+                "components": [
+                  "NE11",
+                  "NE22",
+                  "NE33",
+                  "NE12",
+                  "NE13",
+                  "NE23"
+                ]
+              }
+            },
+            "frame_times": [
+              0.0,
+              0.0010000000474974513,
+              0.0020000000949949026,
+              0.002374999923631549,
+              0.002937499899417162,
+              0.002990234410390258,
+              0.003069335827603936,
+              0.003148437477648258,
+              0.0031533814035356045,
+              0.0031552352011203766,
+              0.003155930433422327,
+              0.0031569732818752527,
+              0.0031580161303281784,
+              0.003158032428473234,
+              0.003158038714900613,
+              0.0031580477952957153,
+              0.00315804872661829,
+              0.0031580489594489336,
+              0.003158049425110221,
+              0.003158050123602152,
+              0.003158050123602152,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955,
+              0.0031580503564327955
+            ],
+            "frames": 45,
+            "time_period": 0.0031580503564327955
+          }
+        ],
+        "sha256_before": "84d8c5dd89db43cb450561db6fce2caf6e84bc492f9ebd7ca3b60a4c6a9ef710",
+        "unchanged": true
+      }
+    ]
+  },
+  "journal": {
+    "lines": 18115,
+    "submit_calls": 88,
+    "first_save_comment": "# Save by 31305 on 2026_01_30-15.26.37; build 2022 2021_09_16-01.57.30 176069",
+    "last_save_comment": "# Save by 31305 on 2026_05_15-14.47.35; build 2022 2021_09_16-01.57.30 176069",
+    "contains_magnetic_parameter_snapshots": false,
+    "contains_printToFile_calls": false
+  },
+  "outputs": {
+    "fields": [
+      "U",
+      "LE",
+      "NE"
+    ],
+    "absent": [
+      "S",
+      "RF",
+      "FV"
+    ],
+    "LE": "dimensionless logarithmic strain, not stress in Pa",
+    "history_regions": 0,
+    "opening_displacement_extraction": "not found"
+  },
+  "gaps": [
+    "field magnitude/time convention",
+    "boundary and tie interpretation",
+    "per-case input/result provenance",
+    "mesh/increment verification",
+    "reaction/energy balance",
+    "benchmark/quantitative experiment comparison",
+    "UEL baseline diff"
+  ],
+  "source_sha256": {
+    "uMag.for": "20f97ab2a9da940a0b0858975c2d14df39a35a7dfe6083af2eda03d4b5910d32",
+    "jn_100MT_input.inp": "a58d2b8feb152c94d6b0a5d58bcd866d8f090c136d10e3be34af94062ea828f1",
+    "Job-1.inp": "e7d12815893dee2dddc2571caa87396774cdaf6221b9ab8237bb93ce257d2bde",
+    "Job-KONG.inp": "11e18a23b727f5d2a61ac1244a2af5262686b9d08e786fb88c69f3964084342b",
+    "Node.txt": "681d7111a5d3f215773f0818a51af838394640e793c7905e22c360c238044fff",
+    "Element.txt": "46724bde6f0c6efadc5daaf7f87caf5a86c70621c54b5008d4de8fe33c5c8d6a",
+    "Nset1.txt": "d19d9df7fda145e9f0d0e55c69332f18fc820270667822f99226132a67e4bbb6",
+    "Nset2.txt": "5f30ec410cf2859f6f3be13c4705d8060de6b8f7c42ecd0d81fecc9af9606687",
+    "Elset1.txt": "d3f02563335ad5b73b1aa9f84b7440ce3ff2f70a4f7f1154b93b4076ba6cd0a7",
+    "Elset2.txt": "48c8be2d0cbae73d5425c5db76907d07967f51c980a440c2c75d0bfdede3974e",
+    "ElDummy1.txt": "e0e2f1f8e47059597d078fed9a416374e5e6beb75614bfc28f1b439dbbd9057b",
+    "ElDummy2.txt": "d3a6987400b026efa292deb09d3492fdc91ec0bfee071ee3bbb5be72e25e4079",
+    "jn_100MT_input.pes": "3ae19ccdb11c2ac05e4b2ec1220794fb8fd45e4e9e73bb43df8e0098c984bd77",
+    "jn0_100MT_input-1.pes": "d882ecb912ce17f7daf67e64001f2e68234c77787034a576f828c3f63a380da6",
+    "jn_100MT_input.par": "dbb1036a3ad7dccbd3aee3481fab85ee69be6cee8990c21ccd7261dda42244ae",
+    "jn0_100MT_input-1.par": "c5ed6225b55ee3ea6071a642673e6dec49f3f45c6e76ceb4e7897941208a6d9f",
+    "jn_100MT_input.msg": "aa7509798a47ba8ae78dadce8dd80538a1b4fb75246e1a2734d4790f1f57fd3e",
+    "jn0_100MT_input-1.msg": "a5bf9bd61e27fd28925ed1e747e7f8e929a9c6a90a0b061ce6e765a0cf7eccc6",
+    "jn_100MT_input.dat": "129b69aef4227a2f7c2db3649fdbaf7c98a88682e9485a35bbc10ab5fc7608d2",
+    "jn0_100MT_input-1.dat": "c3c6f55464e50ccc4b32ad95a7c95040bc165a4391c8610ba205711dd2bc3724",
+    "jn1.jnl": "64a4f8d6c9e4469abd331e108d7e92402f07a6b2835c53ebcc2c2953d07e3d15"
+  }
+}

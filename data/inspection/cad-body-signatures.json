@@ -1,0 +1,82 @@
+[
+  {
+    "source": "jiaonang.STEP",
+    "solid_entity_id": 617,
+    "label": "切除-拉伸2",
+    "topological_geometry_signature_1e_minus_9": "65a149f0d2ebba4f56bae85a867b04ad65c63f7127ee3d3cf433f59e20e9fbab",
+    "same_signature_as": [
+      {
+        "source": "jn1/jn.STEP",
+        "solid_entity_id": 379
+      }
+    ]
+  },
+  {
+    "source": "jiaonang.STEP",
+    "solid_entity_id": 632,
+    "label": "切除-旋转13",
+    "topological_geometry_signature_1e_minus_9": "a2ddd54189c0d5e710d9cb3cd669a22ba6e0971c07f9551a697e70bf3b3463a0",
+    "same_signature_as": []
+  },
+  {
+    "source": "jiaonang.STEP",
+    "solid_entity_id": 1158,
+    "label": "阵列(圆周)1",
+    "topological_geometry_signature_1e_minus_9": "709f86ddf64bef0d9897e59ab840004f9744750724a2de15abf03c933aec0902",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn.STEP",
+    "solid_entity_id": 379,
+    "label": "切除-拉伸2",
+    "topological_geometry_signature_1e_minus_9": "65a149f0d2ebba4f56bae85a867b04ad65c63f7127ee3d3cf433f59e20e9fbab",
+    "same_signature_as": [
+      {
+        "source": "jiaonang.STEP",
+        "solid_entity_id": 617
+      }
+    ]
+  },
+  {
+    "source": "jn1/jn1.STEP",
+    "solid_entity_id": 10,
+    "label": "切除-旋转1",
+    "topological_geometry_signature_1e_minus_9": "1ecca2a9a466a9b92738de27320c5c1ecf62b41c674a7ee0b93ce4983c6097fe",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn1.STEP",
+    "solid_entity_id": 1387,
+    "label": "阵列(圆周)1",
+    "topological_geometry_signature_1e_minus_9": "b81e886299266d8d0581d2dc3992d8d5c5ea211508fb21def3242b0dd83d4395",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn1.STEP",
+    "solid_entity_id": 1391,
+    "label": "切除-拉伸2",
+    "topological_geometry_signature_1e_minus_9": "960f4d6fc03e199017349fa4669ad2b126d2a5e88af06023b1b56ef3a9cbde4d",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn2.STEP",
+    "solid_entity_id": 534,
+    "label": "切除-拉伸2",
+    "topological_geometry_signature_1e_minus_9": "702e4ffab8c4ef82963eeeb2f072407ffc5f30b9eb388248a5dd0b764de57a84",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn2.STEP",
+    "solid_entity_id": 1048,
+    "label": "切除-旋转13",
+    "topological_geometry_signature_1e_minus_9": "823a12ea2b858ec23c3aad556eb9512e8a09c250318a5239e9294b8cedca4739",
+    "same_signature_as": []
+  },
+  {
+    "source": "jn1/jn2.STEP",
+    "solid_entity_id": 1055,
+    "label": "阵列(圆周)1",
+    "topological_geometry_signature_1e_minus_9": "0c37c7e4b3d705ae6d170be1af59cf4aa7b4e79086ecfc87f15cc0a53df76c6b",
+    "same_signature_as": []
+  }
+]

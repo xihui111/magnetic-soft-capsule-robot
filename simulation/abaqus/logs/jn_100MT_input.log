@@ -1,0 +1,33 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB jn_100MT_input
+Abaqus 2022
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 5 tokens from Flexnet server localhost.
+<9994 out of 9999 licenses remain available>.
+Begin Compiling Abaqus/Standard User Subroutines
+2026-05-15 14:26:36
+Intel(R) Fortran Intel(R) 64 Compiler Classic for applications running on Intel(R) 64, Version 2021.7.0 Build 20220726_000000
+Copyright (C) 1985-2022 Intel Corporation.  All rights reserved.
+
+End Compiling Abaqus/Standard User Subroutines
+Begin Linking Abaqus/Standard User Subroutines
+  正在创建库 standardU.lib 和对象 standardU.exp
+libirc.lib(fast_mem_ops.obj) : warning LNK4210: 存在 .CRT 节；可能有未处理的静态初始值设定项或结束符
+End Linking Abaqus/Standard User Subroutines
+2026-05-15 14:26:40
+Begin Analysis Input File Processor
+2026-05-15 14:26:40
+Run pre.exe
+2026-05-15 14:26:49
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+2026-05-15 14:26:49
+Run standard.exe
+2026-05-15 14:27:35
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+2026-05-15 14:27:37
+Run SMASimUtility.exe
+2026-05-15 14:27:37
+End SIM Wrap-up
+Abaqus JOB jn_100MT_input COMPLETED

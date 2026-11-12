@@ -1,49 +1,69 @@
-# 陈纪坤的求职项目库
+# 胶囊式磁性软体机器人设计制造与运动研究
 
-这个项目库用于积累可复用的简历和面试素材。每个项目保留个人贡献、技术方法、成果、证据与表述限制，再根据具体岗位选取内容。
+本项目围绕胶囊式磁性软体机器人的结构与磁化设计、磁力耦合仿真、制造及运动开展研究。面向不同管腔条件，采用**主动磁驱推进与被动蠕动随动互补的多模态运动设计**，兼顾运动可控性与环境顺应性，探索软体胶囊对不同受限环境的适应能力。
 
-当前收录 1 个项目，整理日期为 2026-11-11。当前求职方向以机构设计、机械仿真为主；具身智能算法与强化学习为正在学习的方向。
+主动运动通过外部磁场实现滚动和螺旋推进；被动运动利用模拟蠕动产生的外部作用实现随动。项目分别完成了两类运动实验，并开展弯曲管道运动及模拟释药演示。这里的“协同适应”指两类运动能力的互补设计，联合驱动与模式自动切换仍有待进一步验证。
 
-仓库以私人项目档案形式维护，主分支为`main`。当前内容是研究与求职资料，不包含CAD源模型、Abaqus工程、UEL源码或可运行的算法项目。
+本仓库按**一个完整研究项目**维护，收录研究说明、STEP模型、Abaqus/UEL输入与源码、历史运行核查、论文原文和实验视频入口。
 
-## 项目索引
+## 代表结果
 
-| 项目 | 类型与周期 | 已确认的个人工作 | 当前状态 |
-|---|---|---|---|
-| [胶囊式磁性软体机器人设计制造与运动研究](projects/capsule-magnetic-soft-robot.md) | 本科毕设，2025.09—2026.06 | 结构与磁化设计、仿真、制造、涂层、运动与释药实验 | 已归档；个人贡献已确认；保留少量技术核对项 |
+| 结果 | 测试条件与适用范围 |
+|---|---|
+| **螺旋推进峰值11.6 mm/s** | 内径13 mm管道、11 mT、2 Hz；沿用论文图4-6报告值 |
+| **湿态薄片摩擦系数约降低59.4%** | PDMS方形薄片湿态对照试验，摩擦系数约0.254降至0.103；不等同于整机管道运动阻力降幅 |
+| 主动磁驱与被动随动两类运动能力 | 分别完成直管/弯曲管道磁驱运动与乳胶管模拟蠕动随动实验 |
 
-## 使用入口
+更多条件、证据位置及限制见[实验结果](docs/experimental-results.md)。上述实验结果不由本次仿真核查重新计算。
 
-- [基础信息与方向](base-profile.md)：仅存放已确认的个人背景和求职方向。
-- [项目完整梳理](project-notes/capsule-magnetic-soft-robot/项目梳理.md)：理解项目目标、技术路线和完成情况。
-- [简历与面试素材](project-notes/capsule-magnetic-soft-robot/简历与面试素材.md)：机构设计版、仿真版及面试问题。
-- [证据与口径](project-notes/capsule-magnetic-soft-robot/证据与口径.md)：核查数字、实验条件和材料差异。
-- [信息确认记录](project-notes/capsule-magnetic-soft-robot/信息确认记录.md)：保存本人确认和后续可补事项。
-- [原始材料索引](project-notes/capsule-magnetic-soft-robot/原始材料索引.md)：回到原论文、过程材料和视频。
-- [新项目模板](templates/project-card.md)：后续项目沿用同一结构。
-- [更新指南](UPDATE_GUIDE.md)：从GitHub网页修改、上传或使用Git更新。
-- [更新记录](CHANGELOG.md)：每次新增、修正与材料补充的记录。
-- [原件保存说明](sources/README.md)：论文和视频原件的位置、后续补充方式。
+## 运动演示
 
-## 当前项目概览
+| 主动磁驱螺旋推进 | 模拟蠕动被动随动 |
+|---|---|
+| [![主动磁驱螺旋推进](media/previews/active-helical.jpg)](https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/helical-propulsion.mp4) | [![模拟蠕动被动随动](media/previews/passive-peristalsis.jpg)](https://github.com/xihui111/magnetic-soft-capsule-robot/releases/download/v1.0.0-materials/passive-peristalsis.mp4) |
+| 外部旋转磁场驱动机体旋转，螺旋结构转化为轴向运动 | 压缩环与柔性管道近似模拟蠕动，观察胶囊随动 |
 
-胶囊式磁性软体机器人项目形成了结构与磁化设计、Abaqus磁力耦合仿真、可编程光固化制造、水凝胶涂层及运动/模拟释药测试的完整过程。本人独立完成这些工作，使用实验室现有打印与磁驱平台，UEL在已有代码基础上修改适配。
+![弯曲管道中的胶囊样机](media/previews/curved-pipe.jpg)
 
-代表结果包括13 mm管道、11 mT、2 Hz条件下11.6 mm/s的螺旋推进峰值，以及湿态PDMS薄片摩擦系数约0.254降至0.103。实验条件、来源页码及适用边界见[证据与口径](project-notes/capsule-magnetic-soft-robot/证据与口径.md)。
+[全部6段原始MP4及说明](media/README.md) · [论文PDF与可编辑原文](paper/README.md) · [原始材料下载](https://github.com/xihui111/magnetic-soft-capsule-robot/releases/tag/v1.0.0-materials)
 
-<details>
-<summary>查看实验视频抽帧总览</summary>
+## 技术路线
 
-![六段实验与制造视频的抽样画面](project-notes/capsule-magnetic-soft-robot/evidence/video-contact-sheet.jpg)
+1. **结构与磁化设计：**使用SolidWorks设计非等径主体与双线螺旋结构，结合磁化分布实现外场响应；论文标称整体尺寸9 mm × 15 mm、壁厚0.8 mm。
+2. **磁力耦合仿真：**使用Abaqus及在已有代码基础上修改适配的UEL研究磁场下的结构变形。原始输入、网格、运行日志和结果图均保留。
+3. **材料与制造：**配制PDMS/钕铁硼复合软材料，使用磁性可编程光固化系统分体打印并装配样机。
+4. **表面减摩：**附加水凝胶涂层，并通过湿态薄片对照试验评估界面摩擦特性。
+5. **多模态运动与功能测试：**开展滚动、螺旋推进、弯曲管道、模拟蠕动随动及模拟药物释放实验，使用Origin处理数据。
 
-视频原件未随仓库上传，抽帧用于识别素材，不替代完整实验复核。
+## 仓库结构
 
-</details>
+```text
+cad/                         STEP主模型与仿真几何变体
+simulation/abaqus/            UEL、输入文件、网格include与运行日志
+simulation/results-preview/  原始result_new导出图
+docs/                        项目、实验、CAD、仿真与复现说明
+paper/                       论文及验收原文下载入口
+media/                       原始MP4入口与预览图
+data/                        文件校验清单与只读核查记录
+scripts/                     材料校验工具
+```
 
-## 维护方式
+## 阅读与下载
 
-一个完整项目对应 `projects/` 中的一张卡片。详细说明、证据和访谈记录放在 `project-notes/<项目ID>/`；原始论文、视频与验收资料在本地单独保存，不随仓库上传。原始材料索引保留文件名、读取范围和校验值，实际保存方式见[原件说明](sources/README.md)。
+- [项目概述与研究内容](docs/project-overview.md)
+- [实验结果与证据条件](docs/experimental-results.md)
+- [CAD模型核查](docs/cad-review.md)
+- [Abaqus工程与历史运行核查](docs/simulation-review.md)
+- [材料使用与复现说明](docs/reproduction.md)
+- [数据来源与完整性](docs/data-provenance.md)
+- [更新方式](UPDATE_GUIDE.md)
 
-`status: needs_review` 表示仍有待核对内容，不表示项目尚未完成。本项目已经有验收和答辩通过记录。源模型、仿真工程和原始数据按本人要求后续再补，不阻碍当前归档。
+CAE、ODB、完整journal和原始论文/视频保存在Release附件中；可读源文件、STEP及结果预览在主仓库中。完整`jn1`按原文件名打包，保留完成与失败的历史工况，不改写原输入。
 
-后续投递时，在 `applications/` 中按公司和岗位保存 JD、选用的项目条目和简历版本。可以调整重点、篇幅与叙事顺序，个人责任和实验条件须保持一致。
+本次只读核查发现，现存仿真工况存在加载幅值、数值奇异警告及失败工况等需要复核的问题。其原始结果不等同于已完成独立复现或网格验证的工程结论，详见[仿真核查](docs/simulation-review.md)。
+
+## 项目背景与贡献
+
+本项目为陈纪坤在哈尔滨工业大学机电工程学院完成的本科毕业论文，指导教师为孟祥和，研究周期2025.09—2026.06。结构与磁化设计、仿真适配、材料制备打印、涂层和运动/释药实验由本人完成；打印与磁驱设备、C#上位机和LabVIEW平台沿用实验室现有系统。UEL基于既有实现修改适配，原作者声明和引用要求保留，见[第三方说明](THIRD_PARTY_NOTICES.md)。
+
+当前证据为实验室样机及模拟环境研究。仓库暂时保留私人可见性，后续按研究更新补充材料与说明。
