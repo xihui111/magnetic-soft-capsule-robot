@@ -31,4 +31,4 @@ git commit -m "Update capsule robot research documentation"
 git push
 ```
 
-根据实际变更增加`cad/`、`simulation/`、`media/`或`data/`等路径。私人仓库需使用有权限的GitHub账号登录。原始资料下载及校验见[数据来源](docs/data-provenance.md)。
+根据实际变更增加`cad/`、`simulation/`、`media/`或`data/`等路径。原始资料下载及校验见[数据来源](docs/data-provenance.md)。
